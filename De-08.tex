@@ -1,0 +1,784 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%             ĐỀ ÔN TẬP – KIỂM TRA – TOÁN THPT (2026 - 2027)
+%  Cấu trúc : Phần I  – Trắc nghiệm nhiều phương án lựa chọn   (Câu 1 -> Câu 10)
+%             Phần II – Trắc nghiệm đúng sai                   (Câu 1 -> Câu 3)
+%             Phần III– Trắc nghiệm trả lời ngắn               (Câu 1 -> Câu 6)
+%             Phần IV – Tự luận                                (Câu 1 -> Câu 2)
+%  Ký hiệu mức độ: NB = Nhận biết | TH = Thông hiểu | VD = Vận dụng | VDC = Vận dụng cao
+%  Mã ID (theo Ma_Tran_ID_Toan_GDPT2018): [Lớp][Phân môn][Chương][Mức độ][Bài]-[Hậu tố]
+%  Mức độ: Y = NB | B = TH | K = VD | G = VDC ; Hậu tố: TN | DS | TL
+%  Quy ước ghi chú mỗi câu: % Chủ đề – Dạng | Mức độ | Đáp án
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Tự động sang trang mới khi khoảng trống không đủ (không cần gói phụ)
+\providecommand{\tmathneed}[1]{\par\penalty-100\ifdim\pagetotal>0pt\ifdim\dimexpr\pagegoal-\pagetotal\relax<#1\relax\newpage\fi\fi}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%                                   PHẦN I
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\phan{I}{Câu trắc nghiệm nhiều phương án lựa chọn}{Thí sinh trả lời từ câu 1 đến câu 10. Mỗi câu hỏi thí sinh chỉ chọn một phương án.}
+
+%--------------------------------- Câu 1 ---------------------------------
+% Tính đơn điệu và cực trị của hàm số | NB | Đáp án: (-1; 2)
+\begin{ex}%[2D1Y1-TN]
+	Cho hàm số $y = f(x)$ có bảng biến thiên như sau:
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[lgt=1.3,espcl=2.1]{$x$/0.8,$f'(x)$/0.8,$f(x)$/1.8}{$-\infty$,$-1$,$2$,$+\infty$}
+			\tkzTabLine{,-,0,+,0,-,}
+			\tkzTabVar{+/$+\infty$,-/$-3$,+/$4$,-/$-\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Hàm số đã cho đồng biến trên khoảng nào sau đây?
+	\choice
+	{$(-\infty; -1)$}
+	{\True $(-1; 2)$}
+	{$(-3; 4)$}
+	{$(2; +\infty)$}
+	\loigiai[-1]{
+		Dựa vào bảng biến thiên, ta thấy $f'(x) > 0$ trên khoảng $(-1; 2)$ nên hàm số đồng biến trên khoảng $(-1; 2)$.
+	}
+\end{ex}
+
+%--------------------------------- Câu 2 ---------------------------------
+% Giá trị lớn nhất và giá trị nhỏ nhất của hàm số | NB | Đáp án: 10
+\tmathneed{0.15\textheight}
+\begin{ex}%[2D1Y2-TN]
+	Giá trị lớn nhất của hàm số $f(x) = x^3 - 3x^2 - 9x + 5$ trên đoạn $[-2; 2]$ bằng
+	\choice
+	{$3$}
+	{$-17$}
+	{\True $10$}
+	{$5$}
+	\loigiai[-1]{
+		Ta có $f'(x) = 3x^2 - 6x - 9$. Giải phương trình $f'(x) = 0 \Leftrightarrow x = -1$ (thuộc $[-2; 2]$) hoặc $x = 3$ (loại).\\
+		Tính giá trị tại các điểm biên và điểm tới hạn: $f(-2) = 3$, $f(-1) = 10$, $f(2) = -17$.\\
+		Vậy $\max \limits_{[-2; 2]} f(x) = 10$.
+	}
+\end{ex}
+
+%--------------------------------- Câu 3 ---------------------------------
+% Đường tiệm cận của đồ thị hàm số | TH | Đáp án: 2
+\tmathneed{0.15\textheight}
+\begin{ex}%[2D1B3-TN]
+	Đồ thị của hàm số $y = \dfrac{\sqrt{4x^2 + 1}}{x - 1}$ có bao nhiêu đường tiệm cận ngang?
+	\choice
+	{\True $2$}
+	{$1$}
+	{$0$}
+	{$3$}
+	\loigiai[-1]{
+		Ta tính giới hạn của hàm số khi $x \to +\infty$ và $x \to -\infty$:
+		\[
+		\lim \limits_{x \to +\infty} \dfrac{\sqrt{4x^2 + 1}}{x - 1} = \lim \limits_{x \to +\infty} \dfrac{\sqrt{4 + \dfrac{1}{x^2}}}{1 - \dfrac{1}{x}} = 2, \qquad \lim \limits_{x \to -\infty} \dfrac{\sqrt{4x^2 + 1}}{x - 1} = \lim \limits_{x \to -\infty} \dfrac{-\sqrt{4 + \dfrac{1}{x^2}}}{1 - \dfrac{1}{x}} = -2.
+		\]
+		Suy ra đồ thị hàm số có $2$ đường tiệm cận ngang là $y = 2$ và $y = -2$.
+	}
+\end{ex}
+
+%--------------------------------- Câu 4 ---------------------------------
+% Đường tiệm cận của đồ thị hàm số | TH | Đáp án: (4; 0)
+\tmathneed{0.15\textheight}
+\begin{ex}%[2D1B3-TN]
+	Đường tiệm cận xiên của đồ thị hàm số $y = \dfrac{-x^2 + 3x + 2}{x + 1}$ cắt trục hoành tại điểm nào sau đây?
+	\choice
+	{$(0; 4)$}
+	{$(-4; 0)$}
+	{$(2; 0)$}
+	{\True $(4; 0)$}
+	\loigiai[-1]{
+		Chia đa thức ta được $y = \dfrac{-x^2 + 3x + 2}{x + 1} = -x + 4 - \dfrac{2}{x + 1}$.\\
+		Vì $\lim \limits_{x \to \pm\infty} \left(-\dfrac{2}{x + 1}\right) = 0$ nên đường thẳng $y = -x + 4$ là tiệm cận xiên của đồ thị hàm số.\\
+		Cho $y = 0 \Rightarrow x = 4$. Vậy tiệm cận xiên cắt trục hoành tại điểm $(4; 0)$.
+	}
+\end{ex}
+
+%--------------------------------- Câu 5 ---------------------------------
+% Các quy tắc tính đạo hàm | NB | Đáp án: (2; 3)
+\tmathneed{0.15\textheight}
+\begin{ex}%[1D7Y2-TN]
+	Đồ thị hàm số $y = x^3 - 6x^2 + 9x + 1$ nhận điểm nào sau đây làm tâm đối xứng?
+	\choice
+	{$(2; -3)$}
+	{\True $(2; 3)$}
+	{$(-2; 3)$}
+	{$(3; 1)$}
+	\loigiai[-1]{
+		Ta có $y' = 3x^2 - 12x + 9$ và $y'' = 6x - 12$.\\
+		Hoành độ tâm đối xứng (điểm uốn) là nghiệm của phương trình $y'' = 0 \Leftrightarrow 6x - 12 = 0 \Leftrightarrow x = 2$.\\
+		Thay $x = 2$ vào hàm số ta được $y(2) = 2^3 - 6 \cdot 2^2 + 9 \cdot 2 + 1 = 3$. Vậy tâm đối xứng là $I(2; 3)$.
+	}
+\end{ex}
+
+%--------------------------------- Câu 6 ---------------------------------
+% Khảo sát sự biến thiên và vẽ đồ thị của hàm số | TH | Đáp án: y = \frac{x + 2}{x - 1}
+\tmathneed{0.22\textheight}
+\begin{ex}%[2D1B4-TN]
+	\immini[thm]{
+		Đường cong trong hình vẽ bên dưới là đồ thị của hàm số nào sau đây?
+		\choice
+		{\True $y = \dfrac{x + 2}{x - 1}$}
+		{$y = \dfrac{x - 2}{x - 1}$}
+		{$y = \dfrac{x + 2}{x + 1}$}
+		{$y = \dfrac{2x + 2}{x - 1}$}
+	}{
+		\begin{tikzpicture}[scale=0.47, line join=round, line cap=round, font=\footnotesize]
+			
+			\draw[->] (-3.8,0) -- (5.6,0) node[below] {$x$};
+			\draw[->] (0,-4.4) -- (0,5.4) node[left] {$y$};
+			
+			\draw[dashed] (1,-4.2) -- (1,5.1);
+			\draw[dashed] (-3.6,1) -- (5.3,1);
+			
+			\draw[very thick, samples=70, smooth, domain=-3.5:0.4] plot (\x, {1 + 3/(\x - 1)});
+			\draw[very thick, samples=70, smooth, domain=1.75:5.2] plot (\x, {1 + 3/(\x - 1)});
+			
+			\fill (-2,0) circle (2.2pt);
+			\fill (0,-2) circle (2.2pt);
+			
+			\node[below left] at (0,0) {$O$};
+			\node[below right] at (1,0) {$1$};
+			\node[above left] at (0,1) {$1$};
+			\node[below] at (-2,0) {$-2$};
+			\node[left] at (0,-2) {$-2$};
+		\end{tikzpicture}
+	}
+	\loigiai[-1]{
+		Quan sát đồ thị ta thấy tiệm cận đứng là $x = 1$, tiệm cận ngang là $y = 1$, và đồ thị đi qua hai điểm $(-2; 0)$ và $(0; -2)$.\\
+		Đối chiếu các phương án, chỉ có hàm số $y = \dfrac{x + 2}{x - 1}$ thỏa mãn đầy đủ các tính chất trên.
+	}
+\end{ex}
+
+%--------------------------------- Câu 7 ---------------------------------
+% Biểu thức toạ độ của các phép toán vectơ | NB | Đáp án: m = 5
+\tmathneed{0.15\textheight}
+\begin{ex}%[2H2Y3-TN]
+	Trong không gian với hệ tọa độ $Oxyz$, cho hai vectơ $\vec{a} = (2; -1; 3)$ và $\vec{b} = (m; 4; -2)$. Với giá trị nào của $m$ thì hai vectơ $\vec{a}$ và $\vec{b}$ vuông góc với nhau?
+	\choice
+	{$m = -5$}
+	{$m = 1$}
+	{$m = -1$}
+	{\True $m = 5$}
+	\loigiai[-1]{
+		Hai vectơ $\vec{a}$ và $\vec{b}$ vuông góc với nhau khi và chỉ khi:
+		\[
+		\vec{a} \cdot \vec{b} = 0 \Leftrightarrow 2m + (-1) \cdot 4 + 3 \cdot (-2) = 0 \Leftrightarrow 2m - 10 = 0 \Leftrightarrow m = 5.
+		\]
+	}
+\end{ex}
+
+%--------------------------------- Câu 8 ---------------------------------
+% Toạ độ của vectơ trong không gian | NB | Đáp án: 5
+\tmathneed{0.15\textheight}
+\begin{ex}%[2H2Y2-TN]
+	Trong không gian với hệ tọa độ $Oxyz$, cho hai điểm $A(1; -2; 5)$ và $B(4; 2; -3)$. Độ dài hình chiếu vuông góc của đoạn thẳng $AB$ lên mặt phẳng $(Oxy)$ bằng
+	\choice
+	{$\sqrt{89}$}
+	{$7$}
+	{\True $5$}
+	{$4$}
+	\loigiai[-1]{
+		Hình chiếu vuông góc của hai điểm $A(1; -2; 5)$ và $B(4; 2; -3)$ lên mặt phẳng $(Oxy)$ lần lượt là $A'(1; -2; 0)$ và $B'(4; 2; 0)$.\\
+		Ta có $\overrightarrow{A'B'} = (3; 4; 0)$, suy ra độ dài hình chiếu là $A'B' = \sqrt{3^2 + 4^2 + 0^2} = 5$.
+	}
+\end{ex}
+
+%--------------------------------- Câu 9 ---------------------------------
+% Các số đặc trưng đo xu thế trung tâm (Mẫu ghép nhóm) | NB | Đáp án: [20; 30)
+\tmathneed{0.15\textheight}
+\begin{ex}%[1X5Y1-TN]
+	Một mẫu số liệu ghép nhóm gồm bốn nhóm $[0; 10)$, $[10; 20)$, $[20; 30)$, $[30; 40)$ có tần số tương ứng là $4;\ 11;\ 15;\ 6$. Trung vị của mẫu số liệu ghép nhóm này thuộc nhóm nào sau đây?
+	\choice
+	{$[10; 20)$}
+	{\True $[20; 30)$}
+	{$[30; 40)$}
+	{$[0; 10)$}
+	\loigiai[-1]{
+		Cỡ mẫu là $n = 4 + 11 + 15 + 6 = 36$, suy ra $\dfrac{n}{2} = 18$.\\
+		Tần số tích lũy đến hết nhóm $[10; 20)$ là $4 + 11 = 15 < 18$, đến hết nhóm $[20; 30)$ là $15 + 15 = 30 \ge 18$.\\
+		Vậy trung vị của mẫu số liệu ghép nhóm thuộc nhóm $[20; 30)$.
+	}
+\end{ex}
+
+%-------------------------------- Câu 10 ---------------------------------
+% Phương sai và độ lệch chuẩn (Mẫu ghép nhóm) | NB | Đáp án: 100
+\tmathneed{0.15\textheight}
+\begin{ex}%[2X3Y2-TN]
+	Một mẫu số liệu ghép nhóm có độ lệch chuẩn bằng $2{,}5$. Nếu nhân tất cả các giá trị đại diện với $4$ rồi cộng thêm $5$ (giữ nguyên tần số của các nhóm) thì phương sai mới của mẫu số liệu ghép nhóm bằng bao nhiêu?
+	\choice
+	{$10$}
+	{$40$}
+	{\True $100$}
+	{$105$}
+	\loigiai[-1]{
+		Khi nhân mỗi giá trị đại diện với $4$ và cộng thêm $5$ (giữ nguyên tần số), phép cộng hằng số không làm thay đổi độ phân tán nên độ lệch chuẩn mới là $s_{\text{mới}} = 4 \cdot 2{,}5 = 10$.\\
+		Vậy phương sai mới là $s_{\text{mới}}^2 = 10^2 = 100$.
+	}
+\end{ex}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%                                   PHẦN II
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\tmathneed{0.30\textheight}
+\phan{II}{Câu trắc nghiệm đúng sai}{Thí sinh trả lời từ câu 1 đến câu 3. Trong mỗi ý \textbf{a)}, \textbf{b)}, \textbf{c)}, \textbf{d)} ở mỗi câu, thí sinh chọn đúng hoặc sai.}
+
+%--------------------------------- Câu 1 ---------------------------------
+% Tính đơn điệu và cực trị của hàm số | TH | Đáp án: a) Đ  b) Đ  c) S  d) Đ
+\begin{ex}%[2D1B1-DS]
+	Cho hàm số $f(x) = x^3 - 3x^2 - 9x + 2$. Xét tính đúng sai của các khẳng định sau:
+	\choiceTFt
+	{\True Hàm số nghịch biến trên khoảng $(-1; 3)$}
+	{\True Hàm số đạt cực đại tại $x = -1$ với giá trị cực đại $y_{\text{CĐ}} = 7$}
+	{Giá trị nhỏ nhất của hàm số trên đoạn $[0; 4]$ bằng $-20$}
+	{\True Đồ thị hàm số cắt trục hoành tại đúng $3$ điểm phân biệt}
+	\loigiai[5]{
+		\begin{itemchoice}
+			\itemch Đúng. Ta có $f'(x) = 3x^2 - 6x - 9 = 3(x + 1)(x - 3)$. Dấu $f'(x) < 0 \Leftrightarrow x \in (-1; 3)$ nên hàm số nghịch biến trên khoảng $(-1; 3)$.
+			\itemch Đúng. Đạo hàm $f'(x)$ đổi dấu từ dương sang âm khi đi qua $x = -1$ nên hàm số đạt cực đại tại $x = -1$ và $y_{\text{CĐ}} = f(-1) = 7$.
+			\itemch Sai. Trên đoạn $[0; 4]$, ta có $f(0) = 2$, $f(3) = -25$, $f(4) = -18$. Vậy $\min \limits_{[0; 4]} f(x) = -25 \ne -20$.
+			\itemch Đúng. Vì $y_{\text{CĐ}} = f(-1) = 7 > 0$ và $y_{\text{CT}} = f(3) = -25 < 0$, đồng thời $\lim \limits_{x \to -\infty} f(x) = -\infty$, $\lim \limits_{x \to +\infty} f(x) = +\infty$ nên đồ thị cắt trục hoành tại đúng $3$ điểm phân biệt.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%--------------------------------- Câu 2 ---------------------------------
+% Toạ độ của vectơ trong không gian | TH | Đáp án: a) Đ  b) Đ  c) Đ  d) S
+\tmathneed{0.24\textheight}
+\begin{ex}%[2H2B2-DS]
+	Trong một nhà thi đấu thể thao thông minh, người ta gắn hệ trục tọa độ $Oxyz$ sao cho mặt sàn nằm trong mặt phẳng $(Oxy)$, trục $Oz$ hướng thẳng đứng lên trên và đơn vị trên mỗi trục là mét. Một camera AI theo dõi chiến thuật được lắp cố định trên trần tại điểm $S(2; 4; 6)$ và đang quan sát hai vị trí trên sàn là $A(2; 4; 0)$ và $B(8; 4; 0)$.
+	\choiceTFt
+	{\True Hình chiếu vuông góc của camera $S$ lên mặt sàn là điểm $A$}
+	{\True Khoảng cách từ camera $S$ đến vị trí $B$ bằng $6\sqrt{2}\text{ m}$}
+	{\True Hình chiếu vuông góc của camera $S$ lên mặt phẳng $(Oxz)$ là điểm $(2; 0; 6)$}
+	{Góc giữa hai tia ngắm $\overrightarrow{SA}$ và $\overrightarrow{SB}$ bằng $60^\circ$}
+	\loigiai[5]{
+		\begin{itemchoice}
+			\itemch Đúng. Hình chiếu vuông góc của $S(2; 4; 6)$ lên mặt phẳng $(Oxy)$ là điểm $(2; 4; 0)$, trùng với điểm $A$.
+			\itemch Đúng. Ta có $\overrightarrow{SB} = (6; 0; -6)$, suy ra $SB = \sqrt{6^2 + 0^2 + (-6)^2} = 6\sqrt{2}\text{ (m)}$.
+			\itemch Đúng. Hình chiếu vuông góc của $S(2; 4; 6)$ lên mặt phẳng $(Oxz)$ có tung độ bằng $0$, là điểm $(2; 0; 6)$.
+			\itemch Sai. Ta có $\overrightarrow{SA} = (0; 0; -6)$ và $\overrightarrow{SB} = (6; 0; -6)$, suy ra:
+			\[
+			\cos\left(\overrightarrow{SA}, \overrightarrow{SB}\right) = \dfrac{0 \cdot 6 + 0 \cdot 0 + (-6) \cdot (-6)}{6 \cdot 6\sqrt{2}} = \dfrac{\sqrt{2}}{2} \Rightarrow \left(\overrightarrow{SA}, \overrightarrow{SB}\right) = 45^\circ.
+			\]
+		\end{itemchoice}
+	}
+\end{ex}
+
+%--------------------------------- Câu 3 ---------------------------------
+% Phương sai và độ lệch chuẩn (Mẫu ghép nhóm) | VD | Đáp án: a) Đ  b) Đ  c) S  d) Đ
+\tmathneed{0.24\textheight}
+\begin{ex}%[2X3K2-DS]
+	Một trạm kiểm định đo quãng đường di chuyển được sau mỗi lần sạc đầy pin (đơn vị: $\text{km}$) của $40$ chiếc xe máy điện cùng dòng và thu được bảng số liệu ghép nhóm sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|}
+			\hline
+			Quãng đường ($\text{km}$) & $[60; 70)$ & $[70; 80)$ & $[80; 90)$ & $[90; 100)$ \\
+			\hline
+			Số xe & $4$ & $12$ & $16$ & $8$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\choiceTFt
+	{\True Tứ phân vị thứ nhất của mẫu số liệu ghép nhóm bằng $75\text{ km}$}
+	{\True Quãng đường di chuyển trung bình của mẫu số liệu ghép nhóm bằng $82\text{ km}$}
+	{Nhà sản xuất cam kết ít nhất $70\%$ số xe chạy được từ $80\text{ km}$ trở lên sau mỗi lần sạc. Mẫu khảo sát đạt cam kết này}
+	{\True Độ lệch chuẩn của mẫu số liệu ghép nhóm bằng $9\text{ km}$}
+	\loigiai[5]{
+		\begin{itemchoice}
+			\itemch Đúng. Cỡ mẫu $n = 40$ nên $\dfrac{n}{4} = 10$. Nhóm chứa $Q_1$ là $[70; 80)$ với tần số $12$ và tần số tích lũy trước đó là $4$.\\
+			Ta có $Q_1 = 70 + \dfrac{10 - 4}{12} \cdot 10 = 75\text{ (km)}$.
+			\itemch Đúng. Giá trị đại diện các nhóm lần lượt là $65;\ 75;\ 85;\ 95$.\\
+			Số trung bình là $\overline{x} = \dfrac{4 \cdot 65 + 12 \cdot 75 + 16 \cdot 85 + 8 \cdot 95}{40} = \dfrac{3280}{40} = 82\text{ (km)}$.
+			\itemch Sai. Tỉ lệ số xe chạy được từ $80\text{ km}$ trở lên là $\dfrac{16 + 8}{40} = \dfrac{24}{40} = 60\% < 70\%$, không đạt cam kết.
+			\itemch Đúng. Phương sai của mẫu số liệu ghép nhóm là:
+			\[
+			s^2 = \dfrac{4(65 - 82)^2 + 12(75 - 82)^2 + 16(85 - 82)^2 + 8(95 - 82)^2}{40} = \dfrac{1156 + 588 + 144 + 1352}{40} = \dfrac{3240}{40} = 81.
+			\]
+			Suy ra độ lệch chuẩn $s = \sqrt{81} = 9\text{ (km)}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%                                  PHẦN III
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\tmathneed{0.24\textheight}
+\phan{III}{Câu trắc nghiệm trả lời ngắn}{Thí sinh trả lời từ câu 1 đến câu 6.}
+
+%--------------------------------- Câu 1 ---------------------------------
+% Giá trị lớn nhất và giá trị nhỏ nhất của hàm số | TH | Đáp án: 450
+\begin{ex}%[2D1B2-TL]
+	Một hệ thống trồng rau thủy canh thông minh hiện có $150$ lít dung dịch dinh dưỡng nồng độ $3{,}2\text{ g/L}$ trong bồn chứa dung tích $800$ lít. Hệ thống tự động bơm thêm $x$ lít nước tinh khiết vào bồn rồi khuấy đều (coi thể tích hỗn hợp bằng tổng thể tích hai chất lỏng). Hỏi cần bơm thêm ít nhất bao nhiêu lít nước để nồng độ dung dịch dinh dưỡng không vượt quá $0{,}8\text{ g/L}$?
+	\shortans{450}
+	\loigiai[8]{
+		Khối lượng chất dinh dưỡng hòa tan có trong bồn ban đầu là $150 \cdot 3{,}2 = 480\text{ (g)}$.\\
+		Sau khi bơm thêm $x$ lít nước tinh khiết ($0 \le x \le 650$), nồng độ dung dịch trong bồn là $C(x) = \dfrac{480}{150 + x}\text{ (g/L)}$.\\
+		Theo yêu cầu bài toán:
+		\[
+		\dfrac{480}{150 + x} \le 0{,}8 \Leftrightarrow 150 + x \ge 600 \Leftrightarrow x \ge 450.
+		\]
+		Vậy cần bơm thêm ít nhất $450$ lít nước tinh khiết.
+	}
+\end{ex}
+
+%--------------------------------- Câu 2 ---------------------------------
+% Ứng dụng hình học của tích phân | TH | Đáp án: 36
+\tmathneed{0.18\textheight}
+\begin{ex}%[2D4B3-TL]
+	Lượng dữ liệu $V(t)$ (đơn vị: $\text{GB}$) truyền tải qua một máy chủ lưu trữ đám mây từ thời điểm $t = 0$ giờ đến $t = 12$ giờ trong ngày được mô hình hóa bởi hàm số $V(t) = 50 + 6t^2 - \dfrac{1}{3}t^3$ ($0 \le t \le 12$). Biết tốc độ truyền tải dữ liệu tức thời tại thời điểm $t$ được xác định bởi $v(t) = V'(t)$ (đơn vị: $\text{GB/giờ}$). Tính tốc độ truyền tải dữ liệu lớn nhất trong khoảng thời gian nói trên (đơn vị: $\text{GB/giờ}$).
+	\shortans{36}
+	\loigiai[8]{
+		Tốc độ truyền tải dữ liệu tức thời tại thời điểm $t \in [0; 12]$ là:
+		\[
+		v(t) = V'(t) = 12t - t^2.
+		\]
+		Ta có $v'(t) = 12 - 2t = 0 \Leftrightarrow t = 6 \in [0; 12]$.\\
+		Tính các giá trị: $v(0) = 0$, $v(6) = 12 \cdot 6 - 6^2 = 36$, $v(12) = 0$.\\
+		Vậy tốc độ truyền tải dữ liệu lớn nhất trong khoảng thời gian này là $36\text{ GB/giờ}$.
+	}
+\end{ex}
+
+%--------------------------------- Câu 3 ---------------------------------
+% Ứng dụng hình học của tích phân | VD | Đáp án: 27,78
+\tmathneed{0.23\textheight}
+\begin{ex}%[2D4K3-TL]
+	\immini[thm]{
+		Mặt cắt ngang của một nhà kính nông nghiệp công nghệ cao là một nửa hình tròn bán kính $6\text{ m}$. Bên trong nhà kính, người ta lắp đặt một hệ giàn trồng cây có mặt cắt hình chữ nhật đối xứng qua trục thẳng đứng, cạnh dưới nằm trên nền nhà kính và hai đỉnh trên nằm trên cung tròn (tham khảo hình vẽ). Ở chính giữa hệ giàn, người ta chừa một lối đi rộng $2\text{ m}$ chạy suốt toàn bộ chiều cao của hệ giàn. Tính tổng diện tích mặt cắt lớn nhất của hai phần giàn trồng cây còn lại (đơn vị: $\text{m}^2$, làm tròn kết quả đến hàng phần mười).
+		\shortans{27,8}
+	}{
+		\begin{tikzpicture}[scale=0.6, line join=round, line cap=round, >=stealth, x=0.88cm, y=0.88cm]
+			% =========================================================
+			% KHAI BÁO TỌA ĐỘ CHÍNH (ĐƠN VỊ: MÉT, R = 6 m, LỐI ĐI 2 m)
+			% Hình chữ nhật nội tiếp: x in [-4.5, 4.5], y = sqrt(36 - 4.5^2) = 3.9686
+			% =========================================================
+			\coordinate (O)  at (0,0);
+			\coordinate (A)  at (-4.5,0);
+			\coordinate (B)  at (-1,0);
+			\coordinate (C)  at (1,0);
+			\coordinate (D)  at (4.5,0);
+			
+			\coordinate (A1) at (-4.5,3.9686);
+			\coordinate (B1) at (-1,3.9686);
+			\coordinate (C1) at (1,3.9686);
+			\coordinate (D1) at (4.5,3.9686);
+			
+			\coordinate (Rp) at (3.000,5.1962);
+			
+			% =========================================================
+			% BỐI CẢNH BẦU TRỜI VÀ NỀN NHÀ KÍNH NÔNG NGHIỆP
+			% =========================================================
+			% Nền bầu trời trong xanh
+			\fill[cyan!5!white] (-7.2,0) rectangle (7.2,6.95);
+			
+			% Mặt trời tỏa nắng nhẹ góc trên bên trái
+			\fill[yellow!75!orange, opacity=0.22] (-5.75,5.80) circle (0.68);
+			\fill[yellow!85!orange, opacity=0.80] (-5.75,5.80) circle (0.36);
+			
+			% Đám mây trắng nhẹ phía xa
+			\fill[white, opacity=0.88]
+			(4.65,5.95) ellipse (0.62 and 0.22)
+			(5.15,6.10) ellipse (0.48 and 0.23)
+			(5.60,5.94) ellipse (0.50 and 0.19);
+			
+			% Lớp nền đất và sàn bê tông nhà kính
+			\fill[brown!18!gray!22] (-7.2,-0.32) rectangle (7.2,0);
+			\fill[green!45!black!35] (-7.2,-0.08) rectangle (-6.0,0);
+			\fill[green!45!black!35] (6.0,-0.08) rectangle (7.2,0);
+			\fill[gray!26] (-6.0,-0.16) rectangle (6.0,0);
+			\draw[very thick, gray!65!black] (-7.2,0) -- (7.2,0);
+			
+			% =========================================================
+			% VÒM NHÀ KÍNH NỬA HÌNH TRÒN BÁN KÍNH 6 m
+			% =========================================================
+			% Mặt kính bán trong suốt bên trong nửa hình tròn
+			\fill[cyan!12!white] (6,0) arc (0:180:6) -- cycle;
+			
+			% Các đường gân kính và vệt phản quang bên trong vòm nhà kính
+			\begin{scope}
+				\clip (6,0) arc (0:180:6) -- cycle;
+				% Vệt phản sáng chéo tạo hiệu ứng kính công nghệ cao
+				\fill[white, opacity=0.42] (-5.4,0) -- (-4.2,0) -- (-0.4,6.2) -- (-1.6,6.2) -- cycle;
+				\fill[white, opacity=0.30] (-3.5,0) -- (-3.0,0) -- (0.8,6.2) -- (0.3,6.2) -- cycle;
+				\fill[white, opacity=0.35] (2.2,0) -- (3.1,0) -- (6.5,5.6) -- (5.6,5.6) -- cycle;
+				% Các nan khung kính ngang mờ phía sau
+				\foreach \y in {1.5, 3.0, 4.5} {
+					\draw[very thin, cyan!35!teal!45] (-6.2,\y) -- (6.2,\y);
+				}
+				% Các nan khung kính đứng mờ phía sau
+				\foreach \x in {-4.5, -3.0, -1.5, 1.5, 3.0, 4.5} {
+					\draw[very thin, cyan!35!teal!45] (\x,0) -- (\x,6.2);
+				}
+			\end{scope}
+			
+			% Khung vòm thép đôi của nhà kính
+			\draw[line width=2.8pt, teal!35!gray!65] (6.12,0) arc (0:180:6.12);
+			\draw[very thick, teal!75!black] (6,0) arc (0:180:6);
+			\foreach \ang in {15, 30, 45, 60, 75, 90, 105, 120, 135, 150, 165} {
+				\draw[thick, teal!75!black] (\ang:5.96) -- (\ang:6.18);
+			}
+			
+			% =========================================================
+			% HAI PHẦN GIÀN TRỒNG CÂY THỦY CANH ĐỐI XỨNG
+			% =========================================================
+			% Nền hai phần mặt cắt giàn trồng cây
+			\fill[green!14!teal!14] (A) rectangle (B1);
+			\fill[green!14!teal!14] (C) rectangle (D1);
+			
+			% Nền lối đi chính giữa (rộng 2 m)
+			\fill[orange!8!white, opacity=0.80] (B) rectangle (C1);
+			\fill[gray!35] (-1,0) rectangle (1,0.12);
+			\draw[thin, gray!70!black] (-1,0.12) -- (1,0.12);
+			
+			% Các tầng khay trồng cây, đèn LED và tán cây xanh trong cả hai giàn
+			\foreach \ty in {0.14, 1.08, 2.02, 2.96} {
+				% Khay thủy canh bên trái và bên phải
+				\filldraw[fill=white, draw=teal!65!black, thin] (-4.42,\ty) rectangle (-1.08,\ty+0.14);
+				\filldraw[fill=white, draw=teal!65!black, thin] (1.08,\ty)  rectangle (4.42,\ty+0.14);
+				
+				% Thanh đèn LED sinh học mảnh phía trên mỗi tầng
+				\draw[line width=1.4pt, yellow!85!orange] (-4.25,\ty+0.86) -- (-1.25,\ty+0.86);
+				\draw[line width=1.4pt, yellow!85!orange] (1.25,\ty+0.86)  -- (4.25,\ty+0.86);
+				
+				% Các bụi cây xanh tốt trên giàn bên trái
+				\foreach \px in {-3.95, -3.15, -2.35, -1.55} {
+					\fill[green!52!black!80] (\px-0.18,\ty+0.14) .. controls (\px-0.28,\ty+0.42) and (\px-0.06,\ty+0.52) .. (\px,\ty+0.34) -- cycle;
+					\fill[green!52!black!80] (\px+0.18,\ty+0.14) .. controls (\px+0.28,\ty+0.42) and (\px+0.06,\ty+0.52) .. (\px,\ty+0.34) -- cycle;
+					\fill[green!68!teal!85]  (\px-0.10,\ty+0.14) .. controls (\px-0.12,\ty+0.56) and (\px+0.12,\ty+0.56) .. (\px+0.10,\ty+0.14) -- cycle;
+					\fill[red!78!orange] (\px-0.07,\ty+0.32) circle (1.2pt) (\px+0.09,\ty+0.27) circle (1.1pt);
+				}
+				
+				% Các bụi cây xanh tốt trên giàn bên phải
+				\foreach \px in {1.55, 2.35, 3.15, 3.95} {
+					\fill[green!52!black!80] (\px-0.18,\ty+0.14) .. controls (\px-0.28,\ty+0.42) and (\px-0.06,\ty+0.52) .. (\px,\ty+0.34) -- cycle;
+					\fill[green!52!black!80] (\px+0.18,\ty+0.14) .. controls (\px+0.28,\ty+0.42) and (\px+0.06,\ty+0.52) .. (\px,\ty+0.34) -- cycle;
+					\fill[green!68!teal!85]  (\px-0.10,\ty+0.14) .. controls (\px-0.12,\ty+0.56) and (\px+0.12,\ty+0.56) .. (\px+0.10,\ty+0.14) -- cycle;
+					\fill[red!78!orange] (\px-0.07,\ty+0.32) circle (1.2pt) (\px+0.09,\ty+0.27) circle (1.1pt);
+				}
+			}
+			
+			% Khung thép bao ngoài hai phần giàn trồng cây
+			\draw[very thick, teal!80!black] (A) rectangle (B1);
+			\draw[very thick, teal!80!black] (C) rectangle (D1);
+			
+			% Nét đứt nối đỉnh trên qua lối đi thể hiện tổng thể hình chữ nhật
+			\draw[dashed, thick, teal!75!black] (B1) -- (C1);
+			
+			% =========================================================
+			% TRỤC ĐỐI XỨNG, BÁN KÍNH 6 m VÀ KÍCH THƯỚC LỐI ĐI 2 m
+			% =========================================================
+			% Trục đối xứng thẳng đứng (nét đứt)
+			\draw[dashed, thick, gray!80!black] (0,-0.15) -- (0,6.50);
+			
+			% Bán kính R = 6 m từ tâm O đến cung tròn
+			\draw[line width=3.0pt, white, opacity=0.70] (O) -- (Rp);
+			\draw[->, very thick, red!82!black] (O) -- (Rp);
+			\node[fill=cyan!12!white, inner sep=2pt, red!82!black, font=\small\bfseries]
+			at (2.05,4.72) {$6\text{ m}$};
+			
+			% Nhãn lối đi chính giữa
+			\node[fill=orange!8!white, draw=orange!65!black, thin, rounded corners=2pt, inner sep=3pt, font=\scriptsize\bfseries, brown!65!black]
+			at (0,1.95) {Lối đi};
+			
+			% Đường kích thước chiều rộng lối đi 2 m
+			\draw[thin, gray!80!black] (-1,-0.32) -- (-1,-1.05);
+			\draw[thin, gray!80!black] (1,-0.32)  -- (1,-1.05);
+			\draw[<->, thick, black!85] (-1,-0.82) -- (1,-0.82)
+			node[below, midway, fill=white, inner sep=2.5pt, font=\small] {$2\text{ m}$};
+			
+			% Đánh dấu tâm O và hai đỉnh trên của hệ giàn nằm trên cung tròn
+			\foreach \P in {O, A1, D1} {
+				\fill[white] (\P) circle (2.6pt);
+				\fill[red!82!black] (\P) circle (1.8pt);
+			}
+			\node[below=2pt, font=\small] at (0,-0.02) {$O$};
+		\end{tikzpicture}
+	}
+	\loigiai[8]{
+		Đặt hệ trục tọa độ có gốc tại tâm nửa đường tròn, trục hoành trùng với nền nhà kính. Gọi $x$ ($\text{m}$, $1 < x < 6$) là nửa bề rộng của khung chữ nhật.\\
+		Khi đó chiều cao của khung chữ nhật là $h = \sqrt{6^2 - x^2} = \sqrt{36 - x^2}\text{ (m)}$ và tổng bề rộng của hai phần giàn trồng cây là $2x - 2\text{ (m)}$.\\
+		Tổng diện tích mặt cắt của hai phần giàn trồng cây là:
+		\[
+		S(x) = (2x - 2)\sqrt{36 - x^2}, \qquad x \in (1; 6).
+		\]
+		Đạo hàm của $S(x)$ là:
+		\[
+		S'(x) = 2\sqrt{36 - x^2} + (2x - 2)\cdot \dfrac{-x}{\sqrt{36 - x^2}} = \dfrac{2(36 - x^2) - 2x^2 + 2x}{\sqrt{36 - x^2}} = \dfrac{-4x^2 + 2x + 72}{\sqrt{36 - x^2}}.
+		\]
+		Giải phương trình $S'(x) = 0 \Leftrightarrow 2x^2 - x - 36 = 0 \Leftrightarrow x = \dfrac{9}{2} = 4{,}5$ (thuộc $(1; 6)$) hoặc $x = -4$ (loại).\\
+		Lập bảng biến thiên trên $(1; 6)$ ta thấy $S(x)$ đạt giá trị lớn nhất tại $x = 4{,}5$:
+		\[
+		S_{\max} = S(4{,}5) = (2 \cdot 4{,}5 - 2)\sqrt{36 - 4{,}5^2} = 7 \cdot \dfrac{3\sqrt{7}}{2} = \dfrac{21\sqrt{7}}{2} \approx 27{,}8\ (\text{m}^2).
+		\]
+	}
+\end{ex}
+
+%--------------------------------- Câu 4 ---------------------------------
+% Giá trị lượng giác của một góc từ 0 đến 180 độ | TH | Đáp án: 37,5
+\tmathneed{0.18\textheight}
+\begin{ex}%[0H4B1-TL]
+	Một xuồng tự hành khảo sát chất lượng nước cần vượt qua con sông rộng $150\text{ m}$ giữa hai bờ thẳng song song trong thời gian không quá $75$ giây. Xuồng giữ hướng không đổi và chạy với tốc độ $2{,}5\text{ m/s}$ so với nước. Dòng nước chảy đều dọc theo bờ với tốc độ $2{,}0\text{ m/s}$. Hỏi so với điểm đối diện thẳng góc với vị trí xuất phát ở bờ bên kia, điểm cập bờ của xuồng có thể lệch về phía hạ lưu ít nhất bao nhiêu mét?
+	\shortans{37,5}
+	\loigiai[8]{
+		Gọi $\alpha \in \left[0; \dfrac{\pi}{2}\right)$ là góc giữa hướng mũi xuồng (chếch về phía thượng lưu để giảm độ trôi) và phương vuông góc với bờ sông.\\
+		Thành phần vận tốc của xuồng theo phương vuông góc với bờ là $v_{\perp} = 2{,}5\cos\alpha\text{ (m/s)}$, do đó thời gian qua sông là:
+		\[
+		t = \dfrac{150}{2{,}5\cos\alpha} = \dfrac{60}{\cos\alpha}\text{ (giây)}.
+		\]
+		Để thời gian qua sông không quá $75$ giây, ta cần:
+		\[
+		\dfrac{60}{\cos\alpha} \le 75 \Leftrightarrow \cos\alpha \ge \dfrac{4}{5} = 0{,}8 \Leftrightarrow 0 \le \sin\alpha \le 0{,}6.
+		\]
+		Thành phần vận tốc dọc theo bờ về phía hạ lưu là $v_{\parallel} = 2{,}0 - 2{,}5\sin\alpha\text{ (m/s)}$, suy ra độ lệch về phía hạ lưu là:
+		\[
+		d(\alpha) = v_{\parallel} \cdot t = 60 \cdot \dfrac{2 - 2{,}5\sin\alpha}{\cos\alpha}.
+		\]
+		Xét đạo hàm $d'(\alpha) = 60 \cdot \dfrac{-2{,}5\cos^2\alpha + (2 - 2{,}5\sin\alpha)\sin\alpha}{\cos^2\alpha} = 60 \cdot \dfrac{2\sin\alpha - 2{,}5}{\cos^2\alpha} < 0$ với mọi $\alpha \in \left[0; \dfrac{\pi}{2}\right)$.\\
+		Do đó $d(\alpha)$ nghịch biến, nên $d(\alpha)$ đạt giá trị nhỏ nhất khi $\alpha$ lớn nhất, tức là khi $\cos\alpha = 0{,}8$ và $\sin\alpha = 0{,}6$:
+		\[
+		d_{\min} = 60 \cdot \dfrac{2 - 2{,}5 \cdot 0{,}6}{0{,}8} = 60 \cdot \dfrac{0{,}5}{0{,}8} = 37{,}5\text{ (m)}.
+		\]
+	}
+\end{ex}
+
+%--------------------------------- Câu 5 ---------------------------------
+% Toạ độ của vectơ trong không gian | TH | Đáp án: 8,22
+\tmathneed{0.18\textheight}
+\begin{ex}%[2H2B2-TL]
+	\immini[thm]{
+	Trong không gian với hệ tọa độ $Oxyz$ (đơn vị trên mỗi trục là mét), hai chốt cố định trên giàn khung sân khấu có tọa độ là $A(2; 2; 1)$ và $B(-3; 1; 4)$. Một vòng móc $P$ trượt trên cột thẳng đứng trùng với trục $Oz$, ở độ cao từ $1\text{ m}$ đến $8\text{ m}$. Hai dây cáp được căng thẳng từ vòng móc $P$ đến hai chốt $A$ và $B$. Khi hai dây cáp vuông góc với nhau, tổng chiều dài hai dây cáp bằng bao nhiêu mét? (Làm tròn kết quả đến hàng phần trăm).
+	\shortans{8,22}
+}{
+	\begin{tikzpicture}[scale=0.7, line join=round, line cap=round, >=stealth]
+		% Khai báo tọa độ theo phép chiếu 2D: ex = (-0.70, -0.52), ey = (1.15, 0), ez = (0, 0.72)
+		\coordinate (O)  at (0,0);
+		
+		% Đoạn trượt của vòng móc P trên trục Oz (từ z = 1 đến z = 8) và vị trí P(0; 0; 5)
+		\coordinate (Z1) at (0,0.72);
+		\coordinate (P)  at (0,3.60);
+		\coordinate (Z8) at (0,5.76);
+		
+		% Điểm A(2; 2; 1) và các hình chiếu
+		\coordinate (Ax) at (-1.40,-1.04);
+		\coordinate (Ay) at (2.30,0);
+		\coordinate (A1) at (0.90,-1.04);
+		\coordinate (A)  at (0.90,-0.32);
+		
+		% Điểm B(-3; 1; 4) và các hình chiếu
+		\coordinate (Bx) at (2.10,1.56);
+		\coordinate (By) at (1.15,0);
+		\coordinate (B1) at (3.25,1.56);
+		\coordinate (B)  at (3.25,4.44);
+		
+		% Tia đối trục Ox (nét đứt)
+		\draw[dashed, thin] (O) -- (2.59,1.924);
+		
+		% Hệ trục tọa độ Oxyz
+		\draw[->, thick] (O) -- (-2.24,-1.664) node[below left] {$x$};
+		\draw[->, thick] (O) -- (3.91,0)       node[below] {$y$};
+		\draw[->, thick] (O) -- (0,6.48)       node[left] {$z$};
+		
+		% Đoạn cột thẳng đứng giới hạn vùng trượt từ 1 m đến 8 m trên trục Oz
+		\draw[line width=1.8pt] (Z1) -- (Z8);
+		\draw[thick] (-0.09,0.72) -- (0.09,0.72);
+		\draw[thick] (-0.09,5.76) -- (0.09,5.76);
+		
+		% Các đường dóng tọa độ của A(2; 2; 1) và B(-3; 1; 4)
+		\draw[dashed, thin] (Ax) -- (A1) -- (Ay);
+		\draw[dashed, thin] (A1) -- (A);
+		\draw[dashed, thin] (Bx) -- (B1) -- (By);
+		\draw[dashed, thin] (B1) -- (B);
+		
+		% Ký hiệu góc vuông tại hình chiếu A', B' trên mặt phẳng (Oxy)
+		\draw[thin] (A1) ++(0,0.22) -- ++(-0.22,0) -- ++(0,-0.22);
+		\draw[thin] (B1) ++(0,0.22) -- ++(-0.22,0) -- ++(0,-0.22);
+		
+		% Hai dây cáp căng thẳng PA và PB
+		\draw[very thick] (P) -- (A);
+		\draw[very thick] (P) -- (B);
+		
+		% Ký hiệu góc vuông giữa hai dây cáp tại P
+		\draw[thin] (0.067,3.308) -- (0.357,3.383) -- (0.290,3.675);
+		
+		% Đánh dấu các điểm
+		\foreach \pt in {O, A, B} {
+			\fill (\pt) circle (1.8pt);
+		}
+		\foreach \pt in {Ax, Ay, A1, Bx, By, B1} {
+			\fill (\pt) circle (1.3pt);
+		}
+		% Vòng móc P trượt trên trục Oz
+		\filldraw[fill=white, draw=black, thick] (P) circle (2.6pt);
+		
+		% Nhãn các điểm và mốc tọa độ
+		\node[left=0pt]  at (O)  {$O$};
+		\node[left=4pt]        at (P)  {$P$};
+		\node[left=3pt]       at (A)  {$A$};
+		\node[above right=2pt] at (B)  {$B$};
+		
+		\node[left=3pt]        at (Z1) {$1$};
+		\node[left=3pt]        at (Z8) {$8$};
+		\node[above left=1pt]  at (Ax) {$2$};
+		\node[above left=1pt]  at (Bx) {$-3$};
+		\node[above=2pt]       at (By) {$1$};
+		\node[below right=1pt] at (Ay) {$2$};
+	\end{tikzpicture}
+}
+	\loigiai[8]{
+		Vì $P$ nằm trên trục $Oz$ ở độ cao từ $1\text{ m}$ đến $8\text{ m}$ nên tọa độ $P(0; 0; z)$ với $1 \le z \le 8$.\\
+		Ta có $\overrightarrow{PA} = (2; 2; 1 - z)$ và $\overrightarrow{PB} = (-3; 1; 4 - z)$.\\
+		Hai dây cáp $PA$ và $PB$ vuông góc với nhau khi và chỉ khi $\overrightarrow{PA} \cdot \overrightarrow{PB} = 0$:
+		\[
+		2 \cdot (-3) + 2 \cdot 1 + (1 - z)(4 - z) = 0 \Leftrightarrow -4 + z^2 - 5z + 4 = 0 \Leftrightarrow z^2 - 5z = 0 \Leftrightarrow \begin{cases} z = 0\text{ (loại)} \\ z = 5\text{ (thỏa mãn).} \end{cases}
+		\]
+		Với $z = 5$, ta có $\overrightarrow{PA} = (2; 2; -4)$ và $\overrightarrow{PB} = (-3; 1; -1)$.\\
+		Tổng chiều dài hai dây cáp là:
+		\[
+		PA + PB = \sqrt{2^2 + 2^2 + (-4)^2} + \sqrt{(-3)^2 + 1^2 + (-1)^2} = \sqrt{24} + \sqrt{11} \approx 8{,}2156 \approx 8{,}22\text{ (m)}.
+		\]
+	}
+\end{ex}
+
+%--------------------------------- Câu 6 ---------------------------------
+% Phương sai và độ lệch chuẩn (Mẫu ghép nhóm) | VD | Đáp án: 2,35
+\tmathneed{0.23\textheight}
+\begin{ex}%[2X3K2-TL]
+	Một nhóm kĩ sư đo độ trễ truyền tín hiệu mạng 5G (đơn vị: $\text{ms}$) qua $40$ lần thử nghiệm đối với hai bộ thu phát tín hiệu A và B, thu được bảng số liệu ghép nhóm sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|}
+			\hline
+			Độ trễ ($\text{ms}$) & $[10; 20)$ & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ \\
+			\hline
+			Bộ thu phát A & $6$ & $12$ & $14$ & $8$ \\
+			\hline
+			Bộ thu phát B & $2$ & $16$ & $18$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tính độ lệch chuẩn của mẫu số liệu ghép nhóm ứng với bộ thu phát A trừ đi độ lệch chuẩn của mẫu số liệu ghép nhóm ứng với bộ thu phát B (đơn vị: $\text{ms}$, làm tròn kết quả đến hàng phần trăm).
+	\shortans{2,35}
+	\loigiai[8]{
+		Giá trị đại diện của bốn nhóm lần lượt là $15;\ 25;\ 35;\ 45$ và cỡ mẫu của mỗi bộ thu phát là $n = 40$.
+		\begin{itemize}
+			\item \textbf{Bộ thu phát A:}
+			Số trung bình $\overline{x}_A = \dfrac{6 \cdot 15 + 12 \cdot 25 + 14 \cdot 35 + 8 \cdot 45}{40} = \dfrac{1240}{40} = 31\text{ (ms)}$.\\
+			Phương sai $s_A^2 = \dfrac{6(15 - 31)^2 + 12(25 - 31)^2 + 14(35 - 31)^2 + 8(45 - 31)^2}{40} = \dfrac{3760}{40} = 94$.\\
+			Độ lệch chuẩn $s_A = \sqrt{94} \approx 9{,}6954\text{ (ms)}$.
+			\item \textbf{Bộ thu phát B:}
+			Số trung bình $\overline{x}_B = \dfrac{2 \cdot 15 + 16 \cdot 25 + 18 \cdot 35 + 4 \cdot 45}{40} = \dfrac{1240}{40} = 31\text{ (ms)}$.\\
+			Phương sai $s_B^2 = \dfrac{2(15 - 31)^2 + 16(25 - 31)^2 + 18(35 - 31)^2 + 4(45 - 31)^2}{40} = \dfrac{2160}{40} = 54$.\\
+			Độ lệch chuẩn $s_B = \sqrt{54} \approx 7{,}3485\text{ (ms)}$.
+		\end{itemize}
+		Hiệu độ lệch chuẩn cần tìm là $s_A - s_B = \sqrt{94} - \sqrt{54} \approx 2{,}3469 \approx 2{,}35\text{ (ms)}$.
+	}
+\end{ex}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%                                   PHẦN IV
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\tmathneed{0.24\textheight}
+\phan{IV}{Tự luận}{Thí sinh trả lời từ câu 1 đến câu 2.}
+
+%--------------------------------- Câu 1 ---------------------------------
+% Khảo sát sự biến thiên và vẽ đồ thị hàm số bậc ba | TH – VD
+\begin{ex}
+	(1{,}0 điểm) Khảo sát sự biến thiên và vẽ đồ thị của hàm số $y = -x^3 - 6x^2 - 9x - 2$.
+	\loigiai{
+		\textbf{1. Tập xác định:} $\mathscr{D} = \mathbb{R}$.\\
+		\textbf{2. Sự biến thiên:}
+		\begin{itemize}
+			\item Đạo hàm: $y' = -3x^2 - 12x - 9$.\\
+			Giải phương trình $y' = 0 \Leftrightarrow -3(x + 3)(x + 1) = 0 \Leftrightarrow x = -3$ hoặc $x = -1$.
+			\item Giới hạn tại vô cực:
+			\[
+			\lim \limits_{x \to -\infty} y = \lim \limits_{x \to -\infty} x^3\left(-1 - \dfrac{6}{x} - \dfrac{9}{x^2} - \dfrac{2}{x^3}\right) = +\infty, \qquad
+			\lim \limits_{x \to +\infty} y = \lim \limits_{x \to +\infty} x^3\left(-1 - \dfrac{6}{x} - \dfrac{9}{x^2} - \dfrac{2}{x^3}\right) = -\infty.
+			\]
+			\item Bảng biến thiên:
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[lgt=1.3,espcl=2.2]{$x$/0.8,$y'$/0.8,$y$/1.8}{$-\infty$,$-3$,$-1$,$+\infty$}
+					\tkzTabLine{,-,0,+,0,-,}
+					\tkzTabVar{+/$+\infty$,-/$-2$,+/$2$,-/$-\infty$}
+				\end{tikzpicture}
+			\end{center}
+			\item Hàm số đồng biến trên khoảng $(-3; -1)$; nghịch biến trên mỗi khoảng $(-\infty; -3)$ và $(-1; +\infty)$.
+			\item Hàm số đạt cực tiểu tại $x = -3$, $y_{\text{CT}} = -2$; đạt cực đại tại $x = -1$, $y_{\text{CĐ}} = 2$.
+		\end{itemize}
+		\textbf{3. Đồ thị:}
+		\begin{itemize}
+			\item Giao điểm của đồ thị với trục tung là điểm $(0; -2)$.
+			\item Ta có $y'' = -6x - 12 = 0 \Leftrightarrow x = -2$, suy ra tâm đối xứng của đồ thị là điểm $I(-2; 0)$ (đồng thời là một giao điểm của đồ thị với trục hoành).
+			\item Đồ thị đi qua các điểm đặc biệt $(-4; 2)$, $(-3; -2)$, $(-2; 0)$, $(-1; 2)$ và $(0; -2)$.
+			\item Hình vẽ đồ thị:
+			\begin{center}
+				\begin{tikzpicture}[scale=0.78, line join=round, line cap=round]
+					% Hệ trục tọa độ
+					\draw[->] (-5.0,0) -- (1.4,0) node[below] {$x$};
+					\draw[->] (0,-4.2) -- (0,4.2) node[left] {$y$};
+					% Nét khuất (đường gióng tọa độ)
+					\draw[dashed] (-4,0) -- (-4,2) -- (0,2);
+					\draw[dashed] (-1,0) -- (-1,2);
+					\draw[dashed] (-3,0) -- (-3,-2) -- (0,-2);
+					% Nét thấy (đồ thị y = -x^3 - 6x^2 - 9x - 2)
+					\draw[very thick, samples=80, smooth, domain=-4.18:0.18] plot (\x, {-\x*\x*\x - 6*\x*\x - 9*\x - 2});
+					% Ghi tên điểm và mốc tọa độ
+					\fill (-4,2) circle (2pt);
+					\fill (-3,-2) circle (2pt);
+					\fill (-2,0) circle (2pt);
+					\fill (-1,2) circle (2pt);
+					\fill (0,-2) circle (2pt);
+					\node[above right] at (0,0) {$O$};
+					\node[below] at (-4,0) {$-4$};
+					\node[above] at (-3,0) {$-3$};
+					\node[below left] at (-2,0) {$-2$};
+					\node[below] at (-1,0) {$-1$};
+					\node[right] at (0,2) {$2$};
+					\node[right] at (0,-2) {$-2$};
+				\end{tikzpicture}
+			\end{center}
+		\end{itemize}
+	}
+\end{ex}
+
+%--------------------------------- Câu 2 ---------------------------------
+% Toạ độ của vectơ trong không gian | VD
+\tmathneed{0.18\textheight}
+\begin{ex}%[2H2K2-TL]
+	(1{,}0 điểm) Trong không gian với hệ tọa độ $Oxyz$, cho ba điểm $A(2; -1; 3)$, $B(6; 3; -1)$ và $C(1; 2; 5)$.
+	\begin{enumerate}
+		
+		\item[a)] (0{,}5 điểm) Tìm tọa độ vectơ $\overrightarrow{AB}$ và tọa độ điểm $M$ thuộc đoạn thẳng $AB$ sao cho $AM = 3MB$.
+		\item[b)] (0{,}5 điểm) Tìm tọa độ điểm $E$ thỏa mãn $\overrightarrow{AE} = 2\overrightarrow{AB} - \overrightarrow{AC}$ và tính độ dài đoạn thẳng $BE$.
+	\end{enumerate}
+	\loigiai{
+		\textbf{a) Tìm tọa độ vectơ $\overrightarrow{AB}$ và tọa độ điểm $M$:}
+		\begin{itemize}
+			\item Ta có $\overrightarrow{AB} = \left(6 - 2; 3 - (-1); -1 - 3\right) = (4; 4; -4)$.
+			\item Vì điểm $M$ thuộc đoạn thẳng $AB$ và $AM = 3MB$ nên $\overrightarrow{AM} = \dfrac{3}{4}\overrightarrow{AB} = (3; 3; -3)$.
+			\item Gọi $M(x_M; y_M; z_M)$, ta có:
+			\[
+			\begin{cases} x_M - 2 = 3 \\ y_M + 1 = 3 \\ z_M - 3 = -3 \end{cases} \Leftrightarrow \begin{cases} x_M = 5 \\ y_M = 2 \\ z_M = 0. \end{cases}
+			\]
+			Vậy $M(5; 2; 0)$.
+		\end{itemize}
+		
+		\textbf{b) Tìm tọa độ điểm $E$ và tính độ dài đoạn thẳng $BE$:}
+		\begin{itemize}
+			\item Ta có $\overrightarrow{AC} = \left(1 - 2; 2 - (-1); 5 - 3\right) = (-1; 3; 2)$.
+			\item Suy ra $2\overrightarrow{AB} - \overrightarrow{AC} = (8; 8; -8) - (-1; 3; 2) = (9; 5; -10)$.
+			\item Gọi $E(x_E; y_E; z_E)$. Từ $\overrightarrow{AE} = 2\overrightarrow{AB} - \overrightarrow{AC}$ ta có:
+			\[
+			\begin{cases} x_E - 2 = 9 \\ y_E + 1 = 5 \\ z_E - 3 = -10 \end{cases} \Leftrightarrow \begin{cases} x_E = 11 \\ y_E = 4 \\ z_E = -7. \end{cases}
+			\]
+			Vậy $E(11; 4; -7)$.
+			\item Ta có $\overrightarrow{BE} = \left(11 - 6; 4 - 3; -7 - (-1)\right) = (5; 1; -6)$, suy ra độ dài đoạn thẳng $BE$ là:
+			\[
+			BE = \sqrt{5^2 + 1^2 + (-6)^2} = \sqrt{62}.
+			\]
+		\end{itemize}
+	}
+\end{ex}
