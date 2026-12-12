@@ -1,0 +1,1145 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%             ĐỀ ÔN TẬP – KIỂM TRA – TOÁN THPT (2026 - 2027)
+%  Cấu trúc : Phần I  – Trắc nghiệm nhiều phương án lựa chọn   (Câu 1 -> Câu 12)
+%             Phần II – Trắc nghiệm đúng sai                   (Câu 1 -> Câu 4)
+%             Phần III– Trắc nghiệm trả lời ngắn               (Câu 1 -> Câu 6)
+%  Ký hiệu mức độ: NB = Nhận biết | TH = Thông hiểu | VD = Vận dụng | VDC = Vận dụng cao
+%  Mã ID (theo Ma_Tran_ID_Toan_GDPT2018): [Lớp][Phân môn][Chương][Mức độ][Bài]-[Hậu tố]
+%  Mức độ: Y = NB | B = TH | K = VD | G = VDC ; Hậu tố: TN | DS | TL
+%  Quy ước ghi chú mỗi câu: % Chủ đề – Dạng | Mức độ | Đáp án
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Tự động sang trang mới khi khoảng trống không đủ (không cần gói phụ)
+\providecommand{\tmathneed}[1]{\par\penalty-100\ifdim\pagetotal>0pt\ifdim\dimexpr\pagegoal-\pagetotal\relax<#1\relax\newpage\fi\fi}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%                                   PHẦN I
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\phan{I}{Câu trắc nghiệm nhiều phương án lựa chọn}{Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.}
+
+%--------------------------------- Câu 1 ---------------------------------
+% Khảo sát sự biến thiên và vẽ đồ thị của hàm số | TH | Đáp án: (-2; 1)
+\begin{ex}%[2D1B4-TN]
+	Cho hàm số $y = f(x)$ có bảng biến thiên như hình vẽ bên dưới. Hàm số đã cho nghịch biến trên khoảng nào dưới đây?
+	\begin{center}
+		\begin{tikzpicture}[draw=dtsec!70!black, text=dtsec!70!black, >=stealth, line width=0.6pt]
+			\colorlet{tmtab}{dtsec!70!black}\colorlet{black}{tmtab}\tikzset{t style/.append style={draw=tmtab, line width=0.6pt}, d style/.append style={draw=tmtab, line width=0.6pt}, double style/.append style={draw=tmtab, double=white, line width=0.6pt}, h style/.append style={pattern color=tmtab}, arrow style/.append style={draw=tmtab, line width=0.6pt}, every node/.append style={text=tmtab}}
+			\tkzTabInit[lgt=1.3,espcl=2.2]{$x$/0.8,$f'(x)$/0.8,$f(x)$/1.8}{$-\infty$,$-2$,$1$,$+\infty$}
+			\tkzTabLine{,+,0,-,0,+,}
+			\tkzTabVar{-/$-\infty$,+/$5$,-/$-2$,+/$+\infty$}
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$(-\infty; -2)$}
+	{$(-2; 5)$}
+	{\True $(-2; 1)$}
+	{$(1; +\infty)$}
+	\loigiai[-1]{
+		Dựa vào bảng biến thiên, ta thấy $f'(x) < 0$ với mọi $x \in (-2; 1)$ nên hàm số đã cho nghịch biến trên khoảng $(-2; 1)$.
+	}
+\end{ex}
+
+%--------------------------------- Câu 2 ---------------------------------
+% Tính đơn điệu và cực trị của hàm số | VD | Đáp án: x = 2
+\tmathneed{0.22\textheight}
+\begin{ex}%[2D1K1-TN]
+	\immini[thm]{
+		Cho hàm số $y = f(x)$ xác định trên $\mathbb{R}$ và có đồ thị hàm số đạo hàm $y = f'(x)$ là đường cong trong hình vẽ bên dưới. Điểm cực tiểu của hàm số $y = f(x)$ là
+		\begin{center}
+			\scalebox{0.8}{
+				
+				
+			}
+		\end{center}
+		\choice
+		{$x = 1$}
+		{$x = -1$}
+		{\True $x = 2$}
+		{$x = -2$}
+	}{
+		\begin{tikzpicture}[scale=0.6, line join=round, line cap=round, text=dtsec!70!black]
+			
+			\draw[->, dtsec!70!black] (-2.8,0) -- (3.2,0) node[below] {$x$};
+			\draw[->, dtsec!70!black] (0,-2.8) -- (0,3.2) node[left] {$y$};
+			
+			\draw[dashed, dtsec!65!black] (1,0) -- (1,-2) -- (0,-2);
+			\draw[dashed, dtsec!65!black] (-2,0) -- (-2,-2) -- (0,-2);
+			
+			\draw[very thick, samples=90, smooth, domain=-2.18:2.42, dtsec!80!black] plot (\x, {0.5*(\x + 1)*(\x + 1)*(\x - 2)});
+			
+			\fill[dtred] (-2,-2) circle (2pt);
+			\fill[dtred] (-1,0) circle (2pt);
+			\fill[dtred] (0,-1) circle (2pt);
+			\fill[dtred] (1,-2) circle (2pt);
+			\fill[dtred] (2,0) circle (2pt);
+			
+			\node[above left] at (0,0) {$O$};
+			\node[above] at (-2,0) {$-2$};
+			\node[below] at (-1,0) {$-1$};
+			\node[above] at (1,0) {$1$};
+			\node[below right] at (2,0) {$2$};
+			\node[right] at (0,-1) {$-1$};
+			\node[below left] at (0,-2) {$-2$};
+			\node[right] at (2.25,1.8) {$y = f'(x)$};
+		\end{tikzpicture}
+	}
+	\loigiai[-1]{
+		Quan sát đồ thị hàm số $y = f'(x)$, ta thấy phương trình $f'(x) = 0$ có hai nghiệm là $x = -1$ và $x = 2$:
+		\begin{itemize}
+			\item Khi đi qua $x = -1$, $f'(x)$ không đổi dấu (luôn mang dấu âm ở hai bên) nên $x = -1$ không phải là điểm cực trị.
+			\item Khi đi qua $x = 2$, $f'(x)$ đổi dấu từ âm sang dương nên $x = 2$ là điểm cực tiểu của hàm số $y = f(x)$.
+		\end{itemize}
+	}
+\end{ex}
+
+%--------------------------------- Câu 3 ---------------------------------
+% Giá trị lớn nhất và giá trị nhỏ nhất của hàm số | TH | Đáp án: 3
+\tmathneed{0.22\textheight}
+\begin{ex}%[2D1B2-TN]
+	\immini[thm]{
+		Cho hàm số $y = f(x)$ liên tục trên đoạn $[-1; 3]$ và có đồ thị như hình vẽ bên dưới. Giá trị lớn nhất của hàm số đã cho trên đoạn $[-1; 3]$ bằng
+		\begin{center}
+			\scalebox{0.7}{
+				
+				
+			}
+		\end{center}
+		\choice
+		{$2$}
+		{$-2$}
+		{$0$}
+		{\True $3$}
+	}{
+		\begin{tikzpicture}[scale=0.75, line join=round, line cap=round, text=dtsec!70!black]
+			
+			\draw[->, dtsec!70!black] (-1.8,0) -- (3.8,0) node[below] {$x$};
+			\draw[->, dtsec!70!black] (0,-2.6) -- (0,3.8) node[left] {$y$};
+			
+			\draw[dashed, dtsec!65!black] (-1,0) -- (-1,1) -- (0,1);
+			\draw[dashed, dtsec!65!black] (2,0) -- (2,-2) -- (0,-2);
+			\draw[dashed, dtsec!65!black] (3,0) -- (3,2) -- (0,2);
+			
+			\draw[very thick, dtsec!80!black] plot[smooth, tension=0.65] coordinates {(-1,1) (0,3) (2,-2) (3,2)};
+			
+			\fill[dtred] (-1,1) circle (2.2pt);
+			\fill[dtred] (0,3) circle (2.2pt);
+			\fill[dtred] (2,-2) circle (2.2pt);
+			\fill[dtred] (3,2) circle (2.2pt);
+			
+			\node[below left] at (0,0) {$O$};
+			\node[below] at (-1,0) {$-1$};
+			\node[above] at (2,0) {$2$};
+			\node[below] at (3,0) {$3$};
+			\node[left] at (0,-2) {$-2$};
+			\node[right] at (0,1) {$1$};
+			\node[left] at (0,2) {$2$};
+			\node[right] at (0,3) {$3$};
+		\end{tikzpicture}
+	}
+	\loigiai[-1]{
+		Quan sát đồ thị hàm số $y = f(x)$ trên đoạn $[-1; 3]$, điểm cao nhất của đồ thị là $(0; 3)$.\\
+		Vậy giá trị lớn nhất của hàm số trên đoạn $[-1; 3]$ bằng $3$.
+	}
+\end{ex}
+
+%--------------------------------- Câu 4 ---------------------------------
+% Đường tiệm cận của đồ thị hàm số | TH | Đáp án: x = 3
+\tmathneed{0.22\textheight}
+\begin{ex}%[2D1B3-TN]
+	Cho hàm số $y = f(x)$ có bảng biến thiên như hình vẽ bên dưới. Tiệm cận đứng của đồ thị hàm số đã cho có phương trình là
+	\begin{center}
+		\begin{tikzpicture}[draw=dtsec!70!black, text=dtsec!70!black, >=stealth, line width=0.6pt]
+			\colorlet{tmtab}{dtsec!70!black}\colorlet{black}{tmtab}\tikzset{t style/.append style={draw=tmtab, line width=0.6pt}, d style/.append style={draw=tmtab, line width=0.6pt}, double style/.append style={draw=tmtab, double=white, line width=0.6pt}, h style/.append style={pattern color=tmtab}, arrow style/.append style={draw=tmtab, line width=0.6pt}, every node/.append style={text=tmtab}}
+			\tkzTabInit[lgt=1.3,espcl=2.5]{$x$/0.8,$f'(x)$/0.8,$f(x)$/1.8}{$-\infty$,$3$,$+\infty$}
+			\tkzTabLine{,-,d,-,}
+			\tkzTabVar{+/{$-2$},-D+/{$-\infty$}/{$+\infty$},-/{$-2$}}
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$y = -2$}
+	{\True $x = 3$}
+	{$y = 3$}
+	{$x = -2$}
+	\loigiai[-1]{
+		Dựa vào bảng biến thiên, ta có $\lim \limits_{x \to 3^-} f(x) = -\infty$ và $\lim \limits_{x \to 3^+} f(x) = +\infty$.\\
+		Do đó tiệm cận đứng của đồ thị hàm số là đường thẳng $x = 3$.
+	}
+\end{ex}
+
+%--------------------------------- Câu 5 ---------------------------------
+% Đường tiệm cận của đồ thị hàm số | TH | Đáp án: y = \frac{2x + 3}{x + 1}
+\tmathneed{0.22\textheight}
+\begin{ex}%[2D1B3-TN]
+	\immini[thm]{
+	Hàm số nào dưới đây có đồ thị như hình vẽ bên?
+	\choice
+	{$y = \dfrac{2x - 3}{x + 1}$}
+	{$y = \dfrac{2x + 3}{x - 1}$}
+	{\True $y = \dfrac{2x + 3}{x + 1}$}
+	{$y = \dfrac{x + 3}{x + 1}$}
+}{
+	\scalebox{0.5}{
+		\begin{tikzpicture}[line join=round, line cap=round, text=dtsec!70!black]
+			
+			\draw[->, dtsec!70!black] (-4.6,0) -- (3.8,0) node[below] {$x$};
+			\draw[->, dtsec!70!black] (0,-1.8) -- (0,5.6) node[left] {$y$};
+			
+			\draw[dashed, dtsec!65!black] (-1,-1.6) -- (-1,5.3);
+			\draw[dashed, dtsec!65!black] (-4.4,2) -- (3.5,2);
+			
+			\draw[very thick, samples=80, smooth, domain=-4.3:-1.3, dtsec!80!black] plot (\x, {2 + 1/(\x + 1)});
+			\draw[very thick, samples=80, smooth, domain=-0.68:3.4, dtsec!80!black] plot (\x, {2 + 1/(\x + 1)});
+			
+			\fill[dtred] (0,3) circle (2.2pt);
+			\fill[dtred] (-1.5,0) circle (2.2pt);
+			
+			\node[below right] at (0,0) {$O$};
+			\node[below right] at (-1,0) {$-1$};
+			\node[above right] at (0,2) {$2$};
+			\node[above right] at (0,3) {$3$};
+		\end{tikzpicture}
+	}
+}
+	\loigiai[-1]{
+		Quan sát đồ thị ta thấy đường tiệm cận đứng là $x = -1$, đường tiệm cận ngang là $y = 2$ và đồ thị cắt trục tung tại điểm $(0; 3)$.\\
+		Đối chiếu các phương án, chỉ có hàm số $y = \dfrac{2x + 3}{x + 1}$ thỏa mãn đầy đủ các tính chất trên.
+	}
+\end{ex}
+
+%--------------------------------- Câu 6 ---------------------------------
+% Vectơ và các phép toán vectơ trong không gian | NB | Đáp án: \overrightarrow{BA} + \overrightarrow{BC} + \ove
+\tmathneed{0.22\textheight}
+\begin{ex}%[2H2Y1-TN]
+	\immini[thm]{
+		Cho hình hộp $ABCD.A'B'C'D'$ (tham khảo hình vẽ). Đẳng thức vectơ nào sau đây đúng?
+		\choice
+		{\True $\overrightarrow{BA} + \overrightarrow{BC} + \overrightarrow{BB'} = \overrightarrow{BD'}$}
+		{$\overrightarrow{BA} + \overrightarrow{BC} + \overrightarrow{BB'} = \overrightarrow{BD}$}
+		{$\overrightarrow{BA} + \overrightarrow{BC} + \overrightarrow{BB'} = \overrightarrow{B'D}$}
+		{$\overrightarrow{BA} + \overrightarrow{BC} + \overrightarrow{BB'} = \overrightarrow{BA'}$}
+	}{
+		\begin{tikzpicture}[scale=0.68, line join=round, line cap=round, draw=dtsec!75!black, text=dtsec!70!black]
+			
+			\coordinate (A) at (0,0);
+			\coordinate (D) at (3.2,0);
+			\coordinate (B) at (-1.1,-1.1);
+			\coordinate (C) at (2.1,-1.1);
+			\coordinate (A') at (0.6,2.2);
+			\coordinate (D') at (3.8,2.2);
+			\coordinate (B') at (-0.5,1.1);
+			\coordinate (C') at (2.7,1.1);
+			
+			\draw[dashed, dtsec!65!black] (A)--(B);
+			\draw[dashed, dtsec!65!black] (A)--(D);
+			\draw[dashed, dtsec!65!black] (A)--(A');
+			
+			\draw (B)--(C)--(D)--(D')--(C')--(B')--cycle;
+			\draw (C)--(C');
+			\draw (B')--(A')--(D');
+			
+			\fill[dtsec!70!black] (A) circle (1.5pt) node[above left] {$A$};
+			\fill[dtsec!70!black] (B) circle (1.5pt) node[below left] {$B$};
+			\fill[dtsec!70!black] (C) circle (1.5pt) node[below right] {$C$};
+			\fill[dtsec!70!black] (D) circle (1.5pt) node[right] {$D$};
+			\fill[dtsec!70!black] (A') circle (1.5pt) node[above left] {$A'$};
+			\fill[dtsec!70!black] (B') circle (1.5pt) node[left] {$B'$};
+			\fill[dtsec!70!black] (C') circle (1.5pt) node[right] {$C'$};
+			\fill[dtsec!70!black] (D') circle (1.5pt) node[above right] {$D'$};
+		\end{tikzpicture}
+	}
+	\loigiai[-1]{
+		Áp dụng quy tắc hình hộp tại đỉnh $B$, tổng ba vectơ cạnh cùng xuất phát từ đỉnh $B$ bằng vectơ đường chéo xuất phát từ đỉnh $B$:
+		\[
+		\overrightarrow{BA} + \overrightarrow{BC} + \overrightarrow{BB'} = \overrightarrow{BD'}.
+		\]
+	}
+\end{ex}
+
+%--------------------------------- Câu 7 ---------------------------------
+% Toạ độ của vectơ trong không gian | NB | Đáp án: (-3; 2; 4)
+\tmathneed{0.15\textheight}
+\begin{ex}%[2H2Y2-TN]
+	Trong không gian với hệ trục tọa độ $Oxyz$, cho điểm $M$ thỏa mãn $\overrightarrow{OM} = 4\vec{k} - 3\vec{i} + 2\vec{j}$. Tọa độ của điểm $M$ là
+	\choice
+	{$(4; -3; 2)$}
+	{\True $(-3; 2; 4)$}
+	{$(-3; 4; 2)$}
+	{$(2; -3; 4)$}
+	\loigiai[-1]{
+		Sắp xếp lại theo đúng thứ tự các vectơ đơn vị $\vec{i}, \vec{j}, \vec{k}$, ta có $\overrightarrow{OM} = -3\vec{i} + 2\vec{j} + 4\vec{k}$.\\
+		Vậy tọa độ của điểm $M$ là $(-3; 2; 4)$.
+	}
+\end{ex}
+
+%--------------------------------- Câu 8 ---------------------------------
+% Khoảng biến thiên, khoảng tứ phân vị (Mẫu ghép nhóm) | NB | Đáp án: 75
+\tmathneed{0.22\textheight}
+\begin{ex}%[2X3Y1-TN]
+	Khảo sát thời gian tự học buổi tối (đơn vị: phút) của $50$ học sinh khối $12$ thu được bảng mẫu số liệu ghép nhóm sau:
+	\begin{center}
+		{\color{dtsec!70!black}
+			\begin{tabular}{|c|c|c|c|c|c|}
+				\hline
+				Thời gian (phút) & $[15; 30)$ & $[30; 45)$ & $[45; 60)$ & $[60; 75)$ & $[75; 90)$ \\
+				\hline
+				Số học sinh & $6$ & $14$ & $16$ & $10$ & $4$ \\
+				\hline
+			\end{tabular}
+		}
+	\end{center}
+	Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng
+	\choice
+	{$90$}
+	{\True $75$}
+	{$60$}
+	{$15$}
+	\loigiai[-1]{
+		Khoảng biến thiên của mẫu số liệu ghép nhóm là hiệu giữa đầu mút phải của nhóm cuối cùng và đầu mút trái của nhóm đầu tiên: $R = 90 - 15 = 75$ (phút).
+	}
+\end{ex}
+
+%--------------------------------- Câu 9 ---------------------------------
+% Khoảng biến thiên, khoảng tứ phân vị (Mẫu ghép nhóm) | NB | Đáp án: [50; 60)
+\tmathneed{0.22\textheight}
+\begin{ex}%[2X3Y1-TN]
+	Quãng đường di chuyển hằng ngày bằng xe buýt điện (đơn vị: $\text{km}$) của $50$ hành khách được thống kê trong bảng sau:
+	\begin{center}
+		{\color{dtsec!70!black}
+			\begin{tabular}{|c|c|c|c|c|c|}
+				\hline
+				Quãng đường ($\text{km}$) & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ & $[50; 60)$ & $[60; 70)$ \\
+				\hline
+				Số hành khách & $5$ & $11$ & $14$ & $12$ & $8$ \\
+				\hline
+			\end{tabular}
+		}
+	\end{center}
+	Nhóm chứa tứ phân vị thứ ba $Q_3$ của mẫu số liệu ghép nhóm trên là
+	\choice
+	{$[30; 40)$}
+	{$[40; 50)$}
+	{\True $[50; 60)$}
+	{$[60; 70)$}
+	\loigiai[-1]{
+		Cỡ mẫu là $n = 50$, suy ra $\dfrac{3n}{4} = 37{,}5$.\\
+		Tần số tích lũy của các nhóm lần lượt là $5;\ 16;\ 30;\ 42;\ 50$. Vì $30 < 37{,}5 \le 42$ nên nhóm chứa tứ phân vị thứ ba $Q_3$ là $[50; 60)$.
+	}
+\end{ex}
+
+%-------------------------------- Câu 10 ---------------------------------
+% Các số đặc trưng đo mức độ phân tán (Không ghép nhóm) | TH | Đáp án: Điểm kiểm tra của học sinh lớp 12A đồng đều hơn 
+\tmathneed{0.22\textheight}
+\begin{ex}%[0X6B3-TN]
+	Kết quả bài kiểm tra môn Toán (thang điểm $10$) của hai lớp $12\text{A}$ và $12\text{B}$ được thống kê trong bảng mẫu số liệu ghép nhóm sau:
+	\begin{center}
+		{\color{dtsec!70!black}
+			\begin{tabular}{|c|c|c|c|c|}
+				\hline
+				Điểm số & $[2; 4)$ & $[4; 6)$ & $[6; 8)$ & $[8; 10]$ \\
+				\hline
+				Lớp $12\text{A}$ (số học sinh) & $2$ & $12$ & $20$ & $6$ \\
+				\hline
+				Lớp $12\text{B}$ (số học sinh) & $6$ & $8$ & $16$ & $10$ \\
+				\hline
+			\end{tabular}
+		}
+	\end{center}
+	Biết rằng hai lớp có cùng điểm trung bình. Căn cứ theo độ lệch chuẩn, kết luận nào sau đây là \textbf{đúng}?
+	\choice
+	{Điểm kiểm tra của học sinh lớp $12\text{B}$ đồng đều hơn so với lớp $12\text{A}$}
+	{\True Điểm kiểm tra của học sinh lớp $12\text{A}$ đồng đều hơn so với lớp $12\text{B}$}
+	{Mức độ phân tán điểm kiểm tra của hai lớp là như nhau vì có cùng điểm trung bình}
+	{Số học sinh đạt điểm giỏi của lớp $12\text{A}$ nhiều hơn lớp $12\text{B}$}
+	\loigiai[-1]{
+		Độ lệch chuẩn đo mức độ phân tán của các số liệu xung quanh số trung bình; độ lệch chuẩn càng nhỏ thì số liệu càng tập trung (đồng đều) quanh giá trị trung bình.\\
+		Vì $s_A \approx 1{,}53 < s_B \approx 1{,}99$ nên điểm kiểm tra của học sinh lớp $12\text{A}$ phân tán ít hơn (đồng đều hơn) so với lớp $12\text{B}$.
+	}
+\end{ex}
+
+%-------------------------------- Câu 11 ---------------------------------
+% Tính đơn điệu và cực trị của hàm số | NB | Đáp án: 10
+\tmathneed{0.15\textheight}
+\begin{ex}%[2D1Y1-TN]
+	Cho hàm số $y = x^3 - 6x^2 + 9x - 2$. Gọi $y_{\text{CĐ}}$ và $y_{\text{CT}}$ lần lượt là giá trị cực đại và giá trị cực tiểu của hàm số đã cho. Giá trị của biểu thức $T = 3y_{\text{CĐ}} - 2y_{\text{CT}}$ bằng
+	\choice
+	{$2$}
+	{$-2$}
+	{$12$}
+	{\True $10$}
+	\loigiai[-1]{
+		Ta có $y' = 3x^2 - 12x + 9 = 0 \Leftrightarrow x = 1$ hoặc $x = 3$.\\
+		Lập bảng biến thiên ta thấy hàm số đạt cực đại tại $x = 1$ với $y_{\text{CĐ}} = 2$ và đạt cực tiểu tại $x = 3$ với $y_{\text{CT}} = -2$.\\
+		Vậy $T = 3y_{\text{CĐ}} - 2y_{\text{CT}} = 3 \cdot 2 - 2 \cdot (-2) = 10$.
+	}
+\end{ex}
+
+%-------------------------------- Câu 12 ---------------------------------
+% Biểu thức toạ độ của các phép toán vectơ | NB | Đáp án: 7\sqrt{2}
+\tmathneed{0.15\textheight}
+\begin{ex}%[2H2Y3-TN]
+	Trong không gian với hệ trục tọa độ $Oxyz$, cho hai vectơ $\vec{a} = (2; -1; 3)$ và $\vec{b} = (1; 3; -2)$. Độ dài của vectơ $\vec{u} = 2\vec{a} - \vec{b}$ bằng
+	\choice
+	{$\sqrt{74}$}
+	{\True $7\sqrt{2}$}
+	{$98$}
+	{$3\sqrt{10}$}
+	\loigiai[-1]{
+		Ta có $2\vec{a} = (4; -2; 6)$, suy ra $\vec{u} = 2\vec{a} - \vec{b} = \left(4 - 1;\ -2 - 3;\ 6 - (-2)\right) = (3; -5; 8)$.\\
+		Độ dài của vectơ $\vec{u}$ là $\left|\vec{u}\right| = \sqrt{3^2 + (-5)^2 + 8^2} = \sqrt{9 + 25 + 64} = \sqrt{98} = 7\sqrt{2}$.
+	}
+\end{ex}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%                                   PHẦN II
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\tmathneed{0.30\textheight}
+\phan{II}{Câu trắc nghiệm đúng sai}{Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý \textbf{a)}, \textbf{b)}, \textbf{c)}, \textbf{d)} ở mỗi câu, thí sinh chọn đúng hoặc sai.}
+
+%--------------------------------- Câu 1 ---------------------------------
+% Giá trị lớn nhất và giá trị nhỏ nhất của hàm số | TH | Đáp án: a) S  b) Đ  c) Đ  d) Đ
+\begin{ex}%[2D1B2-DS]
+	Cho hàm số $y = f(x) = \dfrac{3x - 2}{x + 1}$ có đồ thị $(C)$. Xét tính đúng sai của các mệnh đề sau:
+	\choiceTFt
+	{Tập xác định của hàm số đã cho là $\mathscr{D} = \mathbb{R} \setminus \{1\}$}
+	{\True Đồ thị $(C)$ cắt trục tung tại điểm $(0; -2)$ và có tiệm cận ngang là đường thẳng $y = 3$}
+	{\True Đạo hàm của hàm số là $f'(x) = \dfrac{5}{(x + 1)^2}$ với mọi $x \ne -1$}
+	{\True Giá trị lớn nhất của hàm số trên đoạn $[0; 4]$ bằng $2$}
+	\loigiai[5]{
+		\begin{itemchoice}
+			\itemch Sai. Hàm số xác định khi và chỉ khi $x + 1 \ne 0 \Leftrightarrow x \ne -1$, nên $\mathscr{D} = \mathbb{R} \setminus \{-1\}$.
+			\itemch Đúng. Thay $x = 0$ được $f(0) = -2$ nên $(C)$ cắt $Oy$ tại $(0; -2)$. Lại có $\lim \limits_{x \to \pm\infty} \dfrac{3x - 2}{x + 1} = 3$ nên tiệm cận ngang là $y = 3$.
+			\itemch Đúng. Ta có $f'(x) = \dfrac{3 \cdot 1 - (-2) \cdot 1}{(x + 1)^2} = \dfrac{5}{(x + 1)^2}$ với mọi $x \ne -1$.
+			\itemch Đúng. Vì $f'(x) > 0$ với mọi $x \in [0; 4]$ nên hàm số đồng biến trên đoạn $[0; 4]$. Do đó $\max \limits_{[0; 4]} f(x) = f(4) = \dfrac{3 \cdot 4 - 2}{4 + 1} = 2$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%--------------------------------- Câu 2 ---------------------------------
+% Tính đơn điệu và cực trị của hàm số | VDC | Đáp án: a) Đ  b) Đ  c) Đ  d) S
+\tmathneed{0.24\textheight}
+\begin{ex}%[2D1G1-DS]
+	\immini[thm]{
+	Một hồ nước nhân tạo trong công viên giải trí có đường bờ hồ được mô hình hóa trong hệ trục tọa độ $Oxy$ (mỗi đơn vị trên trục tương ứng với $100\text{ m}$ ngoài thực tế) là một phần đồ thị hàm số bậc ba
+	\[
+	y = f(x) = -x^3 + 6x^2 - 9x + 8 \qquad (0 \le x \le 4).
+	\]
+	Bên cạnh hồ có một tuyến đường dạo bộ chạy thẳng theo phương trình $\Delta:\ 9x + y - 47 = 0$ (tham khảo hình vẽ).
+	
+	Xét tính đúng sai của các mệnh đề sau:
+}{
+		\scalebox{0.7}{
+			\begin{tikzpicture}[line join=round, line cap=round, >=stealth, x=1.1cm, y=0.75cm]
+				
+				
+				
+				
+				
+				
+				\coordinate (O)  at (0,0);
+				\coordinate (P0) at (0,8);
+				\coordinate (P1) at (1,4);
+				\coordinate (P3) at (3,8);
+				\coordinate (P4) at (4,4);
+				
+				
+				
+				
+				\begin{scope}
+					\clip[rounded corners=6pt] (-0.95,-0.95) rectangle (7.25,9.85);
+					
+					
+					\fill[green!16!yellow!14] (-0.95,-0.95) rectangle (7.25,9.85);
+					
+					
+					
+					
+					
+					\fill[yellow!26!orange!22]
+					(0,0) -- plot[smooth, samples=100, domain=0:4] (\x, {-(\x)^3 + 6*(\x)^2 - 9*(\x) + 8})
+					-- (4,0) -- cycle;
+					
+					
+					\begin{scope}
+						\clip (0,0) -- plot[smooth, samples=100, domain=0:4] (\x, {-(\x)^3 + 6*(\x)^2 - 9*(\x) + 8})
+						-- (4,0) -- cycle;
+						\fill[cyan!16!white] (0,0) rectangle (4.05,8.1);
+						
+						\draw[line width=5pt, cyan!28!teal!24]
+						plot[smooth, samples=100, domain=0:4] (\x, {-(\x)^3 + 6*(\x)^2 - 9*(\x) + 8});
+						
+						
+						\foreach \wx/\wy in {
+							0.25/6.35, 2.55/6.85, 1.55/5.15, 2.85/4.85,
+							0.45/2.85, 2.15/2.95, 0.95/1.35, 2.75/1.45
+						} {
+							\draw[thin, cyan!50!blue!55]
+							(\wx,\wy) .. controls ({\wx+0.14},{\wy+0.10}) and ({\wx+0.28},{\wy-0.10}) .. ({\wx+0.42},\wy)
+							.. controls ({\wx+0.56},{\wy+0.10}) and ({\wx+0.70},{\wy-0.10}) .. ({\wx+0.84},\wy);
+						}
+						
+						
+						\begin{scope}[shift={(1.95,3.55)}, scale=0.58]
+							\draw[thin, white, opacity=0.90] (-0.78,-0.16) -- (0.78,-0.16);
+							\filldraw[fill=white, draw=cyan!55!blue!80, thick]
+							(-0.62,0.04) .. controls (-0.42,-0.22) and (0.42,-0.22) .. (0.62,0.04) -- cycle;
+							\filldraw[fill=yellow!78!orange!85, draw=orange!65!black, thin]
+							(-0.34,0.04) rectangle (0.28,0.34);
+							\filldraw[fill=red!75!orange!85, draw=red!45!black, thin]
+							(-0.42,0.34) -- (-0.30,0.52) -- (0.24,0.52) -- (0.36,0.34) -- cycle;
+						\end{scope}
+						
+						
+						\node[text=cyan!65!blue!85, font=\footnotesize\bfseries\itshape] at (1.95,2.05) {Hồ nước nhân tạo};
+					\end{scope}
+					
+					
+					
+					
+					
+					\begin{scope}[shift={(6.15,7.35)}, scale=0.68]
+						\draw[thick, gray!65!black] (-0.65,-1.55) -- (0,0) -- (0.65,-1.55);
+						\draw[thick, teal!65!blue!75] (0,0) circle (1.05);
+						\draw[thin, teal!55!blue!65] (0,0) circle (0.72);
+						\foreach \ang in {0, 45, 90, 135, 180, 225, 270, 315} {
+							\draw[very thin, gray!70!black] (0,0) -- (\ang:1.05);
+							\filldraw[fill=orange!80!red!80, draw=red!50!black, very thin]
+							(\ang:1.05) circle (0.11);
+						}
+						\fill[teal!75!black] (0,0) circle (0.09);
+					\end{scope}
+					
+					
+					\foreach \tx/\ty/\sc in {
+						1.35/8.25/0.74, 2.05/8.85/0.68, 5.75/4.85/0.78,
+						6.45/3.65/0.72, 6.15/1.85/0.76, 6.65/0.55/0.68
+					} {
+						\begin{scope}[shift={(\tx,\ty)}, scale=\sc]
+							\fill[green!30!black!22] (0.04,-0.05) ellipse [x radius=0.26, y radius=0.10];
+							\draw[line width=1.8pt, brown!65!black] (0,-0.04) -- (0,0.28);
+							\fill[green!50!teal!72] (0,0.46) circle (0.24);
+							\fill[green!60!teal!78] (-0.15,0.38) circle (0.17);
+							\fill[green!44!teal!68] (0.15,0.38) circle (0.17);
+							\fill[green!72!yellow!62] (-0.05,0.54) circle (0.10);
+						\end{scope}
+					}
+					
+					
+					\begin{scope}[shift={(5.38,2.65)}, scale=0.62]
+						\filldraw[fill=brown!55!orange!70, draw=brown!45!black, thin]
+						(-0.36,0.08) rectangle (0.36,0.22);
+						\filldraw[fill=brown!65!orange!75, draw=brown!45!black, thin]
+						(-0.38,-0.04) rectangle (0.38,0.06);
+						\draw[thick, gray!75!black] (-0.28,-0.20) -- (-0.28,-0.04) (0.28,-0.20) -- (0.28,-0.04);
+					\end{scope}
+					
+					
+					
+					
+					
+					\fill[orange!14!gray!28]
+					(3.996,9.60) -- (4.316,9.60) -- (5.482,-0.90) -- (5.162,-0.90) -- cycle;
+					\draw[thick, brown!55!gray!75] (3.996,9.60) -- (5.162,-0.90);
+					\draw[thick, brown!55!gray!75] (4.316,9.60) -- (5.482,-0.90);
+					
+					
+					\draw[very thick, red!78!black] (4.156,9.60) -- (5.322,-0.90);
+				\end{scope}
+				
+				
+				\draw[thin, green!35!teal!40, rounded corners=6pt] (-0.95,-0.95) rectangle (7.25,9.85);
+				
+				
+				
+				
+				
+				\draw[line width=1.8pt, teal!78!black, smooth, samples=100, domain=0:4]
+				plot (\x, {-(\x)^3 + 6*(\x)^2 - 9*(\x) + 8});
+				
+				
+				\draw[->, very thick, black!85] (-0.75,0) -- (6.95,0) node[below] {$x$};
+				\draw[->, very thick, black!85] (0,-0.75) -- (0,9.55) node[left] {$y$};
+				\node[below left=2pt, font=\small\bfseries] at (O) {$O$};
+				
+				
+				\draw[dashed, thin, gray!80!black] (1,0) -- (P1) -- (0,4);
+				\draw[dashed, thin, gray!80!black] (3,0) -- (P3) -- (0,8);
+				\draw[dashed, thin, gray!80!black] (4,0) -- (P4) -- (1,4);
+				
+				
+				
+				
+				\foreach \P in {P0, P1, P3, P4} {
+					\fill[white] (\P) circle (2.6pt);
+					\fill[teal!80!black] (\P) circle (1.8pt);
+				}
+				
+				
+				\node[below=3pt, font=\small] at (1,0) {$1$};
+				\node[below=3pt, font=\small] at (3,0) {$3$};
+				\node[below=3pt, font=\small] at (4,0) {$4$};
+				\node[left=3pt, font=\small]  at (0,4) {$4$};
+				\node[left=3pt, font=\small]  at (0,8) {$8$};
+				
+				
+				\node[fill=green!16!yellow!14, inner sep=2pt, text=teal!78!black, font=\small\bfseries]
+				at (1.32,6.95) {$y = f(x)$};
+				
+				\node[fill=green!16!yellow!14, inner sep=2pt, text=red!78!black, font=\small\bfseries]
+				at (4.68,8.95) {$\Delta$};
+				
+				\node[text=brown!60!black, font=\scriptsize\bfseries\itshape, rotate=-80.5]
+				at (4.76,5.85) {Đường dạo bộ};
+			\end{tikzpicture}
+		}
+}
+	\choiceTFt
+	{\True Hàm số $y = f(x)$ đạt cực tiểu tại $x = 1$ và đạt cực đại tại $x = 3$}
+	{\True Trên đoạn $[1; 4]$, giá trị lớn nhất của hàm số $y = f(x)$ bằng $8$}
+	{\True Tiếp tuyến của đường bờ hồ $y = f(x)$ tại điểm $M(4; 4)$ song song với con đường $\Delta$}
+	{Ban quản lí dự định xây một bến thuyền tại điểm $M$ trên phần đường bờ hồ ($0 \le x \le 4$) sao cho khoảng cách từ bến thuyền đến con đường $\Delta$ là ngắn nhất. Khoảng cách ngắn nhất đó ngoài thực tế (làm tròn đến hàng đơn vị) bằng $85\text{ m}$}
+	\loigiai[5]{
+		\begin{itemchoice}
+			\itemch Đúng. Ta có $f'(x) = -3x^2 + 12x - 9 = -3(x - 1)(x - 3) = 0 \Leftrightarrow x = 1$ hoặc $x = 3$. Lập bảng biến thiên ta thấy hàm số đạt cực tiểu tại $x = 1$ và đạt cực đại tại $x = 3$.
+			\itemch Đúng. Tính các giá trị trên đoạn $[1; 4]$: $f(1) = 4$, $f(3) = 8$, $f(4) = 4$. Vậy $\max \limits_{[1; 4]} f(x) = 8$.
+			\itemch Đúng. Đường thẳng $\Delta:\ y = -9x + 47$ có hệ số góc $k = -9$. Tại $x = 4$, ta có $f'(4) = -3 \cdot 4^2 + 12 \cdot 4 - 9 = -9$ và $9 \cdot 4 + 4 - 47 = -7 \ne 0$, nên tiếp tuyến tại $M(4; 4)$ song song với $\Delta$.
+			\itemch Sai. Với mọi điểm $N\left(x; f(x)\right)$ có $x \in [0; 4]$, xét $g(x) = 9x + f(x) - 47 = -x^3 + 6x^2 - 39$.\\
+			Ta có $g'(x) = -3x^2 + 12x \ge 0$ trên $[0; 4]$, suy ra $g(x) \le g(4) = -7 < 0$.\\
+			Do đó khoảng cách từ $N$ đến $\Delta$ là $\mathrm{d}(N, \Delta) = \dfrac{|g(x)|}{\sqrt{9^2 + 1^2}} = \dfrac{-g(x)}{\sqrt{82}} \ge \dfrac{7}{\sqrt{82}}$, đạt nhỏ nhất khi $x = 4$.\\
+			Khoảng cách ngắn nhất ngoài thực tế là $100 \cdot \dfrac{7}{\sqrt{82}} = \dfrac{700}{\sqrt{82}} \approx 77{,}3 \approx 77\text{ (m)} \ne 85\text{ m}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%--------------------------------- Câu 3 ---------------------------------
+% Toạ độ của vectơ trong không gian | TH | Đáp án: a) Đ  b) Đ  c) S  d) Đ
+\tmathneed{0.24\textheight}
+\begin{ex}%[2H2B2-DS]
+	Trong không gian với hệ trục tọa độ $Oxyz$, cho tam giác $ABC$ có $A(1; -2; 3)$, $B(3; 0; 1)$, $C(2; -4; 2)$ và gọi $I$ là trung điểm của đoạn thẳng $AB$. Xét tính đúng sai của các mệnh đề sau:
+	\choiceTFt
+	{\True $\overrightarrow{OA} = \vec{i} - 2\vec{j} + 3\vec{k}$}
+	{\True Tọa độ của vectơ $\overrightarrow{AB}$ là $(2; 2; -2)$}
+	{Tọa độ trung điểm $I$ của đoạn thẳng $AB$ là $I(2; 1; 2)$}
+	{\True Tứ giác $ABDC$ là hình chữ nhật khi $D(4; -2; 0)$ và diện tích hình chữ nhật $ABDC$ bằng $6\sqrt{2}$}
+	\loigiai[2]{
+		\begin{itemchoice}
+			\itemch Đúng. Vì $A(1; -2; 3)$ nên $\overrightarrow{OA} = \vec{i} - 2\vec{j} + 3\vec{k}$.
+			\itemch Đúng. Ta có $\overrightarrow{AB} = (3 - 1; 0 - (-2); 1 - 3) = (2; 2; -2)$.
+			\itemch Sai. Tọa độ trung điểm $I$ của $AB$ là $I\left(\dfrac{1 + 3}{2}; \dfrac{-2 + 0}{2}; \dfrac{3 + 1}{2}\right) = (2; -1; 2)$.
+			\itemch Đúng. Ta có $\overrightarrow{AC} = (1; -2; -1)$, suy ra $\overrightarrow{AB} \cdot \overrightarrow{AC} = 2 \cdot 1 + 2(-2) + (-2)(-1) = 0$, nên $\triangle ABC$ vuông tại $A$.\\
+			Tứ giác $ABDC$ là hình chữ nhật khi $\overrightarrow{CD} = \overrightarrow{AB} \Leftrightarrow D(4; -2; 0)$.\\
+			Khi đó $AB = \sqrt{2^2 + 2^2 + (-2)^2} = 2\sqrt{3}$ và $AC = \sqrt{1^2 + (-2)^2 + (-1)^2} = \sqrt{6}$, suy ra diện tích $S_{ABDC} = AB \cdot AC = 2\sqrt{3} \cdot \sqrt{6} = 6\sqrt{2}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%--------------------------------- Câu 4 ---------------------------------
+% Khoảng biến thiên, khoảng tứ phân vị (Mẫu ghép nhóm) | VD | Đáp án: a) Đ  b) Đ  c) S  d) Đ
+\tmathneed{0.24\textheight}
+\begin{ex}%[2X3K1-DS]
+	Thời gian chờ khám bệnh (đơn vị: phút) của $40$ bệnh nhân tại một phòng khám đa khoa trong buổi sáng được thống kê trong bảng mẫu số liệu ghép nhóm sau:
+	\begin{center}
+		{\color{dtsec!70!black}
+			\begin{tabular}{|c|c|c|c|c|}
+				\hline
+				Thời gian (phút) & $[5; 10)$ & $[10; 15)$ & $[15; 20)$ & $[20; 25)$ \\
+				\hline
+				Số bệnh nhân & $6$ & $10$ & $16$ & $8$ \\
+				\hline
+			\end{tabular}
+		}
+	\end{center}
+	Xét tính đúng sai của các mệnh đề sau:
+	\choiceTFt
+	{\True Số bệnh nhân phải chờ khám bệnh từ $15$ phút trở lên chiếm $60\%$ tổng số bệnh nhân được khảo sát}
+	{\True Ngưỡng thời gian chờ tối đa của $25\%$ số bệnh nhân được vào khám nhanh nhất nằm trong nhóm $[10; 15)$}
+	{Phòng khám đặt cam kết chất lượng sao cho có ít nhất $75\%$ số bệnh nhân được vào khám trong vòng không quá $19$ phút kể từ lúc lấy số. Dựa vào tứ phân vị thứ ba của mẫu số liệu ghép nhóm, phòng khám đã đạt cam kết này}
+	{\True Một phòng khám thứ hai trong cùng hệ thống có cùng thời gian chờ trung bình là $15{,}75$ phút nhưng độ lệch chuẩn bằng $5{,}2$ phút. Căn cứ theo độ lệch chuẩn, thời gian chờ khám bệnh tại phòng khám đang khảo sát ổn định hơn so với phòng khám thứ hai}
+	\loigiai[2]{
+		\begin{itemchoice}
+			\itemch Đúng. Số bệnh nhân chờ từ $15$ phút trở lên là $16 + 8 = 24$ (bệnh nhân), chiếm tỉ lệ $\dfrac{24}{40} \cdot 100\% = 60\%$.
+			\itemch Đúng. Ngưỡng thời gian chờ tối đa của $25\%$ số bệnh nhân được khám nhanh nhất chính là tứ phân vị thứ nhất $Q_1$.\\
+			Ta có $\dfrac{n}{4} = \dfrac{40}{4} = 10$; tần số tích lũy các nhóm lần lượt là $6;\ 16;\ 32;\ 40$, suy ra $Q_1 \in [10; 15)$.
+			\itemch Sai. Ngưỡng thời gian ứng với $75\%$ số bệnh nhân được khám nhanh nhất là tứ phân vị thứ ba $Q_3$.\\
+			Ta có $\dfrac{3n}{4} = 30 \in (16; 32]$, suy ra nhóm chứa $Q_3$ là $[15; 20)$ và:
+			\[
+			Q_3 = 15 + \dfrac{30 - 16}{16} \cdot 5 = 19{,}375\text{ (phút)}.
+			\]
+			Vì $19{,}375 > 19$ nên phòng khám chưa đạt cam kết chất lượng đề ra.
+			\itemch Đúng. Giá trị đại diện các nhóm lần lượt là $7{,}5;\ 12{,}5;\ 17{,}5;\ 22{,}5$.\\
+			Thời gian chờ trung bình là $\overline{x} = \dfrac{6 \cdot 7{,}5 + 10 \cdot 12{,}5 + 16 \cdot 17{,}5 + 8 \cdot 22{,}5}{40} = 15{,}75$ (phút).\\
+			Phương sai là $s^2 = \dfrac{6(7{,}5 - 15{,}75)^2 + 10(12{,}5 - 15{,}75)^2 + 16(17{,}5 - 15{,}75)^2 + 8(22{,}5 - 15{,}75)^2}{40} = 23{,}1875$.\\
+			Suy ra độ lệch chuẩn là $s = \sqrt{23{,}1875} \approx 4{,}82\text{ (phút)} < 5{,}2$ phút, nên thời gian chờ khám bệnh tại phòng khám đang khảo sát ổn định (đồng đều) hơn phòng khám thứ hai.
+		\end{itemchoice}
+	}
+\end{ex}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%                                  PHẦN III
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\tmathneed{0.24\textheight}
+\phan{III}{Câu trắc nghiệm trả lời ngắn}{Thí sinh trả lời từ câu 1 đến câu 6.}
+
+%--------------------------------- Câu 1 ---------------------------------
+% Tính đơn điệu và cực trị của hàm số | TH | Đáp án: 25
+\begin{ex}%[2D1B1-TL]
+	Cho hàm số $y = \dfrac{x^2 - 6x + 13}{x - 3}$ có đồ thị $(C)$. Gọi $A(x_1; y_1)$ là điểm cực đại và $B(x_2; y_2)$ là điểm cực tiểu của đồ thị $(C)$. Tính giá trị của biểu thức $P = 2x_1 + 3x_2 + y_2 - y_1$.
+	\shortans{25}
+	\loigiai[5]{
+		Tập xác định $\mathscr{D} = \mathbb{R} \setminus \{3\}$. Viết lại $y = x - 3 + \dfrac{4}{x - 3}$.\\
+		Ta có đạo hàm $y' = 1 - \dfrac{4}{(x - 3)^2} = 0 \Leftrightarrow (x - 3)^2 = 4 \Leftrightarrow x = 1$ hoặc $x = 5$.\\
+		Lập bảng biến thiên ta thấy đồ thị $(C)$ có điểm cực đại là $A(1; -4)$ và điểm cực tiểu là $B(5; 4)$.\\
+		Vậy $P = 2x_1 + 3x_2 + y_2 - y_1 = 2 \cdot 1 + 3 \cdot 5 + 4 - (-4) = 25$.
+	}
+\end{ex}
+
+%--------------------------------- Câu 2 ---------------------------------
+% Công thức xác suất toàn phần và công thức Bayes | VD | Đáp án: 600
+\tmathneed{0.18\textheight}
+\begin{ex}%[2X6K2-TL]
+	Một xưởng sản xuất đồ gia dụng mỗi tháng sản xuất $x$ sản phẩm ($x \in \mathbb{N}^*$). Biết rằng chi phí cố định (mặt bằng, khấu hao máy móc) của xưởng là $15$ triệu đồng/tháng và chi phí nguyên vật liệu, nhân công trực tiếp để sản xuất một sản phẩm là $120$ nghìn đồng. Giá bán của mỗi sản phẩm phụ thuộc vào sản lượng $x$ theo công thức $p(x) = 0{,}36 - 0{,}0002x$ (triệu đồng/sản phẩm). Giả sử toàn bộ sản phẩm sản xuất ra trong tháng đều được bán hết. Hỏi mỗi tháng xưởng cần sản xuất bao nhiêu sản phẩm để lợi nhuận thu được là lớn nhất?
+	\shortans{600}
+	\loigiai[8]{
+		Quy đổi toàn bộ các đại lượng tiền tệ về cùng đơn vị là \textbf{nghìn đồng}:
+		\begin{itemize}
+			\item Chi phí cố định là $15$ triệu đồng $= 15\,000$ nghìn đồng.
+			\item Tổng chi phí sản xuất $x$ sản phẩm là $C(x) = 15\,000 + 120x$ (nghìn đồng).
+			\item Giá bán mỗi sản phẩm là $p(x) = 1\,000(0{,}36 - 0{,}0002x) = 360 - 0{,}2x$ (nghìn đồng/sản phẩm).
+		\end{itemize}
+		Doanh thu bán $x$ sản phẩm là $R(x) = x \cdot p(x) = 360x - 0{,}2x^2$ (nghìn đồng).\\
+		Lợi nhuận thu được trong tháng là:
+		\[
+		L(x) = R(x) - C(x) = \left(360x - 0{,}2x^2\right) - \left(15\,000 + 120x\right) = -0{,}2x^2 + 240x - 15\,000.
+		\]
+		Ta có $L'(x) = -0{,}4x + 240 = 0 \Leftrightarrow x = 600$.\\
+		Vì $L(x)$ là hàm bậc hai có hệ số bậc hai âm nên $L(x)$ đạt giá trị lớn nhất tại $x = 600$ (với $L(600) = 57\,000$ nghìn đồng $= 57$ triệu đồng).\\
+		Vậy mỗi tháng xưởng cần sản xuất $600$ sản phẩm.
+	}
+\end{ex}
+
+%--------------------------------- Câu 3 ---------------------------------
+% Giá trị lớn nhất và giá trị nhỏ nhất của hàm số | VDC | Đáp án: 11,93
+\tmathneed{0.23\textheight}
+\begin{ex}%[2D1G2-TL]
+	\immini[thm]{
+	Hai khu công nghiệp đặt tại các vị trí $A$ và $B$ cách nhau $8\text{ km}$. Một trạm cấp nước sạch đặt tại vị trí $C$ nằm trên đường trung trực của đoạn thẳng $AB$, cách trung điểm $M$ của đoạn thẳng $AB$ một khoảng $5\text{ km}$. Người ta muốn lắp đặt một hệ thống đường ống dẫn nước từ trạm $C$ đến một điểm chia nhánh $I$ nằm trên đoạn thẳng $MC$, sau đó tách thành hai nhánh thẳng dẫn tới $A$ và $B$ (tham khảo hình vẽ). Tính tổng độ dài ngắn nhất của toàn bộ hệ thống đường ống dẫn nước (đơn vị: $\text{km}$, làm tròn kết quả đến hàng phần trăm).
+}{
+		\scalebox{0.7}{
+			\begin{tikzpicture}[line join=round, line cap=round, >=stealth]
+				
+				
+				
+				
+				\coordinate (M) at (0,0);
+				\coordinate (A) at (-4,0);
+				\coordinate (B) at (4,0);
+				\coordinate (C) at (0,5);
+				\coordinate (I) at (0,2.3);
+				
+				
+				
+				
+				\fill[green!6!yellow!6, rounded corners=8pt] (-6.15,-1.55) rectangle (6.65,6.95);
+				\draw[thin, green!30!teal!35, rounded corners=8pt] (-6.15,-1.55) rectangle (6.65,6.95);
+				
+				
+				\foreach \tx/\ty/\sc in {-3.15/4.45/0.62, 3.15/4.35/0.65, -2.55/3.65/0.52, 2.55/3.55/0.50} {
+					\begin{scope}[shift={(\tx,\ty)}, scale=\sc]
+						\fill[green!30!black!18] (0.04,-0.04) ellipse [x radius=0.28, y radius=0.09];
+						\draw[line width=1.6pt, brown!65!black] (0,-0.02) -- (0,0.22);
+						\fill[green!48!teal!65] (0,0.36) circle (0.24);
+						\fill[green!58!teal!70] (-0.15,0.29) circle (0.17);
+						\fill[green!42!teal!62] (0.15,0.29) circle (0.17);
+					\end{scope}
+				}
+				
+				
+				
+				
+				
+				\draw[dashed, thick, gray!75!black] (A) -- (B);
+				\draw[dashed, thick, gray!75!black] (M) -- (I);
+				
+				
+				\draw[thick, gray!75!black] (0,0.30) -- (0.30,0.30) -- (0.30,0);
+				
+				
+				\draw[thick, gray!75!black] (-2.06,-0.12) -- (-1.94,0.12);
+				\draw[thick, gray!75!black] (-1.92,-0.12) -- (-1.80,0.12);
+				\draw[thick, gray!75!black] (1.80,-0.12) -- (1.92,0.12);
+				\draw[thick, gray!75!black] (1.94,-0.12) -- (2.06,0.12);
+				
+				
+				
+				
+				
+				\draw[line width=4.0pt, cyan!65!blue!85] (C) -- (I);
+				\draw[line width=3.4pt, cyan!65!blue!85] (I) -- (A);
+				\draw[line width=3.4pt, cyan!65!blue!85] (I) -- (B);
+				
+				
+				\draw[line width=1.4pt, cyan!15!white] (C) -- (I);
+				\draw[line width=1.1pt, cyan!15!white] (I) -- (A);
+				\draw[line width=1.1pt, cyan!15!white] (I) -- (B);
+				
+				
+				\draw[->, thick, blue!80!black] (0,3.95) -- (0,3.45);
+				\draw[->, thick, blue!80!black] (-1.75,1.294) -- (-2.25,1.006);
+				\draw[->, thick, blue!80!black] (1.75,1.294) -- (2.25,1.006);
+				
+				
+				\filldraw[fill=orange!75!yellow!85, draw=brown!55!black, thick] (I) circle (0.14);
+				\fill[white] (I) circle (0.045);
+				
+				
+				
+				
+				\begin{scope}[shift={(-4.95,0.12)}, scale=0.82]
+					
+					\fill[gray!30!green!20] (0,-0.04) ellipse [x radius=1.05, y radius=0.16];
+					
+					\filldraw[fill=gray!45, draw=gray!75!black, thin] (-0.72,0.55) rectangle (-0.52,1.38);
+					\fill[red!70!orange!80] (-0.72,1.12) rectangle (-0.52,1.24);
+					\fill[gray!30, opacity=0.75] (-0.56,1.52) circle (0.11) (-0.42,1.65) circle (0.14) (-0.24,1.74) circle (0.11);
+					
+					\filldraw[fill=blue!16!gray!22, draw=blue!40!black, thick]
+					(-0.85,0) -- (0.85,0) -- (0.85,0.62) -- (0.30,0.98) -- (0.30,0.62)
+					-- (-0.28,0.98) -- (-0.28,0.62) -- (-0.85,0.98) -- cycle;
+					
+					\filldraw[fill=gray!55, draw=gray!80!black, thin] (-0.12,0) rectangle (0.32,0.38);
+					\foreach \wx in {-0.68, -0.44, 0.48} {
+						\fill[cyan!35!blue!45] (\wx,0.22) rectangle ({\wx+0.18},0.44);
+					}
+				\end{scope}
+				\node[above=2pt, text=blue!55!black, font=\scriptsize\bfseries] at (-4.95,1.42) {Khu công nghiệp $A$};
+				
+				
+				
+				
+				\begin{scope}[shift={(4.95,0.12)}, scale=0.82]
+					
+					\fill[gray!30!green!20] (0,-0.04) ellipse [x radius=1.05, y radius=0.16];
+					
+					\filldraw[fill=gray!45, draw=gray!75!black, thin] (0.52,0.55) rectangle (0.72,1.38);
+					\fill[red!70!orange!80] (0.52,1.12) rectangle (0.72,1.24);
+					\fill[gray!30, opacity=0.75] (0.56,1.52) circle (0.11) (0.42,1.65) circle (0.14) (0.24,1.74) circle (0.11);
+					
+					\filldraw[fill=blue!16!gray!22, draw=blue!40!black, thick]
+					(-0.85,0) -- (0.85,0) -- (0.85,0.98) -- (0.28,0.62) -- (0.28,0.98)
+					-- (-0.30,0.62) -- (-0.30,0.98) -- (-0.85,0.62) -- cycle;
+					
+					\filldraw[fill=gray!55, draw=gray!80!black, thin] (-0.32,0) rectangle (0.12,0.38);
+					\foreach \wx in {-0.66, 0.26, 0.50} {
+						\fill[cyan!35!blue!45] (\wx,0.22) rectangle ({\wx+0.18},0.44);
+					}
+				\end{scope}
+				\node[above=2pt, text=blue!55!black, font=\scriptsize\bfseries] at (4.95,1.42) {Khu công nghiệp $B$};
+				
+				
+				
+				
+				\begin{scope}[shift={(0,5.08)}, scale=0.82]
+					
+					\fill[green!30!black!20] (0,-0.04) ellipse [x radius=0.92, y radius=0.14];
+					
+					\draw[line width=1.6pt, gray!70!black] (-0.32,0) -- (-0.22,0.66) (0.32,0) -- (0.22,0.66);
+					\draw[thick, gray!70!black] (-0.28,0.28) -- (0.28,0.28) (-0.25,0.50) -- (0.25,0.50);
+					\draw[thin, gray!70!black] (-0.30,0.08) -- (0.27,0.28) (0.30,0.08) -- (-0.27,0.28);
+					
+					\filldraw[fill=cyan!32!blue!38, draw=blue!55!black, thick]
+					(-0.56,0.66) -- (-0.56,1.34) arc (180:360:0.56 and 0.14) -- (0.56,0.66)
+					arc (0:-180:0.56 and 0.14) -- cycle;
+					\filldraw[fill=cyan!18!white, draw=blue!55!black, thick]
+					(0,1.34) ellipse [x radius=0.56, y radius=0.14];
+					
+					\fill[white, opacity=0.90]
+					(0,1.12) .. controls (-0.11,0.96) and (-0.13,0.88) .. (0,0.84)
+					.. controls (0.13,0.88) and (0.11,0.96) .. cycle;
+				\end{scope}
+				\node[above=2pt, text=blue!70!black, font=\scriptsize\bfseries] at (0,6.36) {Trạm cấp nước sạch $C$};
+				
+				
+				
+				
+				
+				\draw[thin, gray!75!black] (-4,-0.12) -- (-4,-1.18);
+				\draw[thin, gray!75!black] (4,-0.12) -- (4,-1.18);
+				\draw[<->, thick, black!85] (-4,-0.98) -- (4,-0.98)
+				node[midway, fill=green!6!yellow!6, inner sep=3pt, text=black!90, font=\small\bfseries] {$8\text{ km}$};
+				
+				
+				\draw[dashed, thin, gray!65!black] (0,5) -- (6.20,5);
+				\draw[dashed, thin, gray!65!black] (4,0) -- (6.20,0);
+				\draw[<->, thick, black!85] (6.02,0) -- (6.02,5)
+				node[midway, fill=green!6!yellow!6, inner sep=3pt, text=black!90, font=\small\bfseries] {$5\text{ km}$};
+				
+				
+				
+				
+				\foreach \P in {A, B, M, C} {
+					\fill[white] (\P) circle (2.6pt);
+					\fill[red!82!black] (\P) circle (1.8pt);
+				}
+				
+				\node[below left=3pt, font=\small\bfseries]  at (A) {$A$};
+				\node[below right=3pt, font=\small\bfseries] at (B) {$B$};
+				\node[below=4pt, font=\small\bfseries]       at (M) {$M$};
+				\node[below right=4pt, font=\small\bfseries] at (C) {$C$};
+				\node[right=6pt, text=brown!65!black, font=\small\bfseries] at (I) {$I$};
+			\end{tikzpicture}
+		}
+	}
+	\shortans{11,93}
+	\loigiai[7]{
+		Đặt $MI = x$ ($\text{km}$, với $0 \le x \le 5$). Khi đó $IC = 5 - x$ và vì $MA = MB = 4\text{ km}$, $MC \perp AB$ nên $IA = IB = \sqrt{x^2 + 4^2} = \sqrt{x^2 + 16}$.\\
+		Tổng độ dài hệ thống đường ống dẫn nước là:
+		\[
+		L(x) = IC + IA + IB = 5 - x + 2\sqrt{x^2 + 16}, \qquad x \in [0; 5].
+		\]
+		Đạo hàm:
+		\[
+		L'(x) = -1 + \dfrac{2x}{\sqrt{x^2 + 16}}.
+		\]
+		Giải phương trình $L'(x) = 0$:
+		\[
+		2x = \sqrt{x^2 + 16} \Leftrightarrow 4x^2 = x^2 + 16 \Leftrightarrow 3x^2 = 16 \Leftrightarrow x = \dfrac{4\sqrt{3}}{3} \approx 2{,}31 \in [0; 5].
+		\]
+		Lập bảng biến thiên trên $[0; 5]$ ta thấy $L(x)$ đạt giá trị nhỏ nhất tại $x = \dfrac{4\sqrt{3}}{3}$ với:
+		\[
+		L_{\min} = 5 - \dfrac{4\sqrt{3}}{3} + 2\sqrt{\dfrac{16}{3} + 16} = 5 - \dfrac{4\sqrt{3}}{3} + \dfrac{16\sqrt{3}}{3} = 5 + 4\sqrt{3} \approx 11{,}928 \approx 11{,}93\text{ (km)}.
+		\]
+	}
+\end{ex}
+
+%--------------------------------- Câu 4 ---------------------------------
+% Toạ độ của vectơ trong không gian | TH | Đáp án: 18
+\tmathneed{0.18\textheight}
+\begin{ex}%[2H2B2-TL]
+	Trong không gian với hệ trục tọa độ $Oxyz$, cho ba điểm $A(1; 2; -1)$, $B(3; 1; 1)$ và $C(5; 6; -3)$. Biết tam giác $ABC$ vuông tại $A$ và điểm $D$ thỏa mãn tứ giác $ABDC$ là hình chữ nhật. Tính diện tích của hình chữ nhật $ABDC$.
+	\shortans{18}
+	\loigiai[6]{
+		Ta có $\overrightarrow{AB} = (2; -1; 2)$ và $\overrightarrow{AC} = (4; 4; -2)$.\\
+		Kiểm tra $\overrightarrow{AB} \cdot \overrightarrow{AC} = 2 \cdot 4 + (-1) \cdot 4 + 2 \cdot (-2) = 0$ nên $AB \perp AC$.\\
+		Độ dài hai cạnh của hình chữ nhật $ABDC$ là:
+		\[
+		AB = \sqrt{2^2 + (-1)^2 + 2^2} = 3, \qquad AC = \sqrt{4^2 + 4^2 + (-2)^2} = \sqrt{36} = 6.
+		\]
+		Vậy diện tích hình chữ nhật $ABDC$ bằng $S = AB \cdot AC = 3 \cdot 6 = 18$.
+	}
+\end{ex}
+
+%--------------------------------- Câu 5 ---------------------------------
+% Toạ độ của vectơ trong không gian | VD | Đáp án: 22,4
+\tmathneed{0.23\textheight}
+\begin{ex}%[2H2K2-TL]
+	Trong không gian với hệ trục tọa độ $Oxyz$, một chiếc đèn chùm trang trí có trọng lượng $50\text{ N}$ được treo cố định ở trạng thái cân bằng tại vị trí $I(0; 0; 0)$ bằng ba sợi dây cáp không dãn $IA, IB, IC$ có cùng chiều dài, với các điểm neo trên trần nhà lần lượt là $A\left(0; 4; 2\sqrt{5}\right)$, $B\left(2\sqrt{3}; -2; 2\sqrt{5}\right)$ và $C\left(-2\sqrt{3}; -2; 2\sqrt{5}\right)$ (tham khảo hình vẽ). Biết rằng các lực căng $\vec{F}_1, \vec{F}_2, \vec{F}_3$ trên ba sợi dây cáp có độ lớn bằng nhau và hướng dọc theo các vectơ $\overrightarrow{IA}, \overrightarrow{IB}, \overrightarrow{IC}$. Tính độ lớn lực căng (đơn vị: $\text{N}$) của mỗi sợi dây cáp (làm tròn kết quả đến hàng phần mười).
+	\begin{center}
+		\scalebox{0.7}{
+			\begin{tikzpicture}[line join=round, line cap=round, >=stealth]
+				
+				
+				
+				
+				\coordinate (I)   at (0,0);
+				
+				
+				\coordinate (A)   at (3.920,3.400);
+				\coordinate (B)   at (-3.276,2.742);
+				\coordinate (C)   at (-0.644,4.058);
+				
+				
+				\coordinate (Ak)  at (2.934,2.545);
+				\coordinate (Bk)  at (-3.041,2.545);
+				\coordinate (Ck)  at (-0.404,2.545);
+				\coordinate (Zk)  at (0,2.545);
+				
+				\coordinate (Zt)  at (0,3.560);
+				
+				
+				\coordinate (F1)  at (1.764,1.530);
+				\coordinate (F2)  at (-1.474,1.234);
+				\coordinate (F3)  at (-0.290,1.826);
+				
+				
+				\coordinate (P1)  at (-1.230,4.255);
+				\coordinate (P2)  at (6.414,4.255);
+				\coordinate (P3)  at (2.994,2.545);
+				\coordinate (P4)  at (-4.650,2.545);
+				
+				
+				\coordinate (P1t) at (-1.230,4.415);
+				\coordinate (P2t) at (6.414,4.415);
+				\coordinate (P3t) at (2.994,2.705);
+				\coordinate (P4t) at (-4.650,2.705);
+				
+				
+				
+				
+				
+				\fill[orange!5!gray!14, opacity=0.86] (P1t) -- (P2t) -- (P3t) -- (P4t) -- cycle;
+				\fill[gray!26] (P4) -- (P3) -- (P3t) -- (P4t) -- cycle;
+				\fill[gray!34] (P3) -- (P2) -- (P2t) -- (P3t) -- cycle;
+				
+				
+				\draw[dashed, thin, gray!65!black] (P4) -- (P1) -- (P2);
+				\draw[dashed, thin, gray!65!black] (P1) -- (P1t);
+				
+				
+				\foreach \P in {A, B, C} {
+					\fill[gray!55!black, opacity=0.75] (\P) ellipse [x radius=0.14, y radius=0.055];
+				}
+				
+				
+				\draw[dashed, thick, gray!70!black] (Ak) -- (A);
+				\draw[dashed, thick, gray!70!black] (Bk) -- (B);
+				\draw[dashed, thick, gray!70!black] (Ck) -- (C);
+				\draw[dashed, thick, black!85]      (Zk) -- (Zt);
+				
+				
+				\draw[thick, gray!70!black] (P1t) -- (P2t) -- (P3t) -- (P4t) -- cycle;
+				\draw[thick, gray!70!black] (P4) -- (P3) -- (P2);
+				\draw[thick, gray!70!black] (P4) -- (P4t) (P3) -- (P3t) (P2) -- (P2t);
+				
+				
+				
+				
+				\draw[->, thick, black!85] (I)  -- (-2.850,-1.425) node[below left] {$x$};
+				\draw[->, thick, black!85] (I)  -- (4.700,0)       node[below] {$y$};
+				\draw[thick, black!85]     (I)  -- (Zk);
+				\draw[->, thick, black!85] (Zt) -- (0,5.050)       node[left] {$z$};
+				
+				
+				
+				
+				\draw[thick, gray!68!black] (I) -- (Ak);
+				\draw[thick, gray!68!black] (I) -- (Bk);
+				\draw[thick, gray!68!black] (I) -- (Ck);
+				
+				
+				\draw[->, line width=1.6pt, red!78!black] (I) -- (F1);
+				\draw[->, line width=1.6pt, red!78!black] (I) -- (F2);
+				\draw[->, line width=1.6pt, red!78!black] (I) -- (F3);
+				
+				
+				\node[below right=1pt, text=red!78!black, font=\small] at (1.58,1.35) {$\vec{F}_1$};
+				\node[below left=1pt, text=red!78!black, font=\small]  at (-1.28,1.08) {$\vec{F}_2$};
+				\node[above left=0pt, text=red!78!black, font=\small]  at (-0.28,1.76) {$\vec{F}_3$};
+				
+				
+				
+				
+				\begin{scope}[shift={(I)}]
+					
+					\draw[thick, brown!65!yellow!80!black] (0,0) -- (0,-0.62);
+					\filldraw[fill=yellow!65!orange!75, draw=brown!55!black, thin]
+					(0,-0.68) ellipse [x radius=0.14, y radius=0.07];
+					\filldraw[fill=yellow!70!orange!70, draw=brown!55!black, thin]
+					(-0.08,-0.74) -- (0.08,-0.74) -- (0.14,-1.08) -- (-0.14,-1.08) -- cycle;
+					
+					
+					\draw[line width=1.4pt, brown!60!yellow!85!black]
+					(-0.12,-1.04) .. controls (-0.36,-1.28) and (-0.78,-1.18) .. (-0.82,-0.86);
+					\draw[line width=1.4pt, brown!60!yellow!85!black]
+					(0.12,-1.04) .. controls (0.36,-1.28) and (0.78,-1.18) .. (0.82,-0.86);
+					\draw[line width=1.2pt, brown!60!yellow!85!black]
+					(-0.08,-1.06) .. controls (-0.24,-1.24) and (-0.42,-1.16) .. (-0.42,-0.92);
+					\draw[line width=1.2pt, brown!60!yellow!85!black]
+					(0.08,-1.06) .. controls (0.24,-1.24) and (0.42,-1.16) .. (0.42,-0.92);
+					
+					
+					\foreach \lx/\ly in {-0.82/-0.86, -0.42/-0.92, 0.42/-0.92, 0.82/-0.86} {
+						
+						\fill[yellow!85!orange, opacity=0.26] (\lx,{\ly+0.14}) circle (0.22);
+						
+						\filldraw[fill=yellow!65!orange!80, draw=brown!55!black, very thin]
+						(\lx,\ly) ellipse [x radius=0.11, y radius=0.035];
+						\filldraw[fill=yellow!25!white, draw=orange!75!brown, thin]
+						({\lx-0.11},{\ly+0.02}) -- ({\lx-0.07},{\ly+0.20})
+						-- ({\lx+0.07},{\ly+0.20}) -- ({\lx+0.11},{\ly+0.02}) -- cycle;
+					}
+					
+					
+					\filldraw[fill=yellow!65!orange!80, draw=brown!55!black, thin]
+					(0,-1.12) ellipse [x radius=0.18, y radius=0.06];
+					\draw[thin, cyan!60!blue!65]
+					(-0.14,-1.15) -- (-0.18,-1.34)
+					(0,-1.18) -- (0,-1.44)
+					(0.14,-1.15) -- (0.18,-1.34);
+					\filldraw[fill=cyan!18!white, draw=cyan!55!blue!75, very thin]
+					(-0.18,-1.38) -- (-0.14,-1.33) -- (-0.18,-1.28) -- (-0.22,-1.33) -- cycle;
+					\filldraw[fill=cyan!18!white, draw=cyan!55!blue!75, very thin]
+					(0.18,-1.38) -- (0.22,-1.33) -- (0.18,-1.28) -- (0.14,-1.33) -- cycle;
+					\filldraw[fill=cyan!22!white, draw=cyan!55!blue!80, very thin]
+					(0,-1.54) -- (0.055,-1.45) -- (0,-1.36) -- (-0.055,-1.45) -- cycle;
+				\end{scope}
+				
+				
+				
+				
+				\foreach \P in {I, A, B, C} {
+					\fill[white] (\P) circle (2.5pt);
+					\fill[black] (\P) circle (1.7pt);
+				}
+				
+				\node[below right=2pt, font=\small] at (I) {$I(0; 0; 0)$};
+				\node[above=4pt, font=\small]       at (A) {$A$};
+				\node[below=3pt, font=\small]  at (B) {$B$};
+				\node[left=2pt, font=\small]  at (C) {$C$};
+			\end{tikzpicture}
+		}
+	\end{center}
+	\shortans{22,4}
+	\loigiai[8]{
+		Ta có $\overrightarrow{IA} = \left(0; 4; 2\sqrt{5}\right)$, $\overrightarrow{IB} = \left(2\sqrt{3}; -2; 2\sqrt{5}\right)$ và $\overrightarrow{IC} = \left(-2\sqrt{3}; -2; 2\sqrt{5}\right)$.\\
+		Độ dài mỗi sợi dây cáp là:
+		\[
+		IA = IB = IC = \sqrt{0^2 + 4^2 + \left(2\sqrt{5}\right)^2} = \sqrt{16 + 20} = 6.
+		\]
+		Vì ba lực căng $\vec{F}_1, \vec{F}_2, \vec{F}_3$ có cùng độ lớn và lần lượt cùng hướng với $\overrightarrow{IA}, \overrightarrow{IB}, \overrightarrow{IC}$ có cùng độ dài bằng $6$, nên tồn tại số thực $k > 0$ sao cho $\vec{F}_1 = k\overrightarrow{IA}$, $\vec{F}_2 = k\overrightarrow{IB}$ và $\vec{F}_3 = k\overrightarrow{IC}$.\\
+		Khi đó tổng ba lực căng là:
+		\[
+		\vec{F}_1 + \vec{F}_2 + \vec{F}_3 = k\left(\overrightarrow{IA} + \overrightarrow{IB} + \overrightarrow{IC}\right) = k\left(0; 0; 6\sqrt{5}\right) = \left(0; 0; 6\sqrt{5}\,k\right).
+		\]
+		Vì chiếc đèn đứng yên ở trạng thái cân bằng dưới tác dụng của trọng lực $\vec{P} = (0; 0; -50)$ nên:
+		\[
+		\vec{F}_1 + \vec{F}_2 + \vec{F}_3 + \vec{P} = \vec{0} \Leftrightarrow 6\sqrt{5}\,k - 50 = 0 \Leftrightarrow k = \dfrac{25}{3\sqrt{5}} = \dfrac{5\sqrt{5}}{3}.
+		\]
+		Vậy độ lớn lực căng của mỗi sợi dây cáp là:
+		\[
+		\left|\vec{F}_1\right| = k \cdot IA = \dfrac{5\sqrt{5}}{3} \cdot 6 = 10\sqrt{5} \approx 22{,}36 \approx 22{,}4\text{ (N)}.
+		\]
+	}
+\end{ex}
+
+%--------------------------------- Câu 6 ---------------------------------
+% Khoảng biến thiên, khoảng tứ phân vị (Mẫu ghép nhóm) | VD | Đáp án: 20
+\tmathneed{0.23\textheight}
+\begin{ex}%[2X3K1-TL]
+	Thời gian giao một đơn hàng thực phẩm (đơn vị: phút) trong khung giờ trưa của một cửa hàng được thống kê theo bảng mẫu số liệu ghép nhóm sau, trong đó tần số $x$ ($x \in \mathbb{N}^*$) của nhóm $[20; 25)$ bị mờ không đọc được:
+	\begin{center}
+		{\color{dtsec!70!black}
+			\begin{tabular}{|c|c|c|c|c|}
+				\hline
+				Thời gian (phút) & $[10; 15)$ & $[15; 20)$ & $[20; 25)$ & $[25; 30)$ \\
+				\hline
+				Số đơn hàng & $4$ & $10$ & $x$ & $6$ \\
+				\hline
+			\end{tabular}
+		}
+	\end{center}
+	Biết rằng tứ phân vị thứ ba $Q_3$ của mẫu số liệu ghép nhóm trên thuộc nhóm $[20; 25)$ và có giá trị bằng $24$ phút. Tìm số đơn hàng có thời gian giao từ $20$ phút đến dưới $25$ phút.
+	\shortans{20}
+	\loigiai[8]{
+		Cỡ mẫu của mẫu số liệu ghép nhóm là $n = 4 + 10 + x + 6 = 20 + x$ (với $x \in \mathbb{N}^*$).\\
+		Suy ra $\dfrac{3n}{4} = \dfrac{3(20 + x)}{4} = 15 + \dfrac{3x}{4}$.\\
+		Theo giả thiết, nhóm chứa tứ phân vị thứ ba $Q_3$ là $[20; 25)$ có đầu mút trái $u_m = 20$, độ dài $h = 5$, tần số $n_m = x$ và tần số tích lũy của các nhóm trước đó là $C = 4 + 10 = 14$.\\
+		Áp dụng công thức tính tứ phân vị thứ ba và giả thiết $Q_3 = 24$, ta có:
+		\[
+		20 + \dfrac{\left(15 + \dfrac{3x}{4}\right) - 14}{x} \cdot 5 = 24 \Leftrightarrow \dfrac{1 + \dfrac{3x}{4}}{x} \cdot 5 = 4 \Leftrightarrow 5 + \dfrac{15x}{4} = 4x \Leftrightarrow \dfrac{x}{4} = 5 \Leftrightarrow x = 20.
+		\]
+		Thử lại với $x = 20$: cỡ mẫu $n = 40$, $\dfrac{3n}{4} = 30 \in (14; 34]$ nên $Q_3 \in [20; 25)$ (thỏa mãn).\\
+		Vậy có $20$ đơn hàng có thời gian giao từ $20$ phút đến dưới $25$ phút.
+	}
+\end{ex}
