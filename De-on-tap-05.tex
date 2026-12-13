@@ -1,0 +1,778 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%             ĐỀ ÔN TẬP SỐ 5 – KIỂM TRA HKI – TOÁN 10 (2026 - 2027)
+%  Cấu trúc : Phần I  – Trắc nghiệm nhiều phương án lựa chọn   (Câu 1 -> Câu 12)
+%             Phần II – Trắc nghiệm đúng sai                   (Câu 1 -> Câu 3)
+%             Phần III– Trắc nghiệm trả lời ngắn               (Câu 1 -> Câu 4)
+%             Phần IV – Tự luận                                (Câu 1 -> Câu 2)
+%  Nội dung : Mệnh đề và Tập hợp – Hệ thức lượng trong tam giác – Vectơ – Tọa độ Oxy – Thống kê
+%  Ký hiệu mức độ: NB = Nhận biết | TH = Thông hiểu | VD = Vận dụng | VDC = Vận dụng cao
+%  Mã ID (theo Ma_Tran_ID_Toan_GDPT2018): [Lớp][Phân môn][Chương][Mức độ][Bài]-[Hậu tố]
+%  Mức độ: Y = NB | B = TH | K = VD | G = VDC ; Hậu tố: TN | DS | TL
+%  Quy ước ghi chú mỗi câu: % Chủ đề – Dạng | Mức độ | Đáp án
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Tự động sang trang mới khi khoảng trống không đủ (không cần gói phụ)
+\providecommand{\tmathneed}[1]{\par\penalty-100\ifdim\pagetotal>0pt\ifdim\dimexpr\pagegoal-\pagetotal\relax<#1\relax\newpage\fi\fi}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%                                   PHẦN I
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\phan{I}{Câu trắc nghiệm nhiều phương án lựa chọn}{Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.}
+
+%--------------------------------- Câu 1 ---------------------------------
+% Tập hợp và các phép toán | TH | Đáp án: [-2; 0]
+\begin{ex}%[0D1B2-TN]
+	Cho hai tập hợp $A = \{x \in \mathbb{R} \mid |x - 1| \le 3\}$ và $B = (0; 5]$. Tập hợp $A \setminus B$ là
+	\choice
+	{$[-2; 0)$}
+	{$(0; 4]$}
+	{\True $[-2; 0]$}
+	{$(4; 5]$}
+	\loigiai[-1]{
+		Ta có $|x - 1| \le 3 \iff -3 \le x - 1 \le 3 \iff -2 \le x \le 4$, suy ra $A = [-2; 4]$.\\
+		Với $B = (0; 5]$, ta có $0 \in A$ và $0 \notin B$, do đó $A \setminus B = [-2; 0]$.
+	}
+\end{ex}
+
+%--------------------------------- Câu 2 ---------------------------------
+% Định lí côsin và định lí sin trong tam giác | TH | Đáp án: 60^\circ
+\tmathneed{0.15\textheight}
+\begin{ex}%[0H4B2-TN]
+	Cho tam giác $ABC$ có độ dài ba cạnh $AB = 5$, $AC = 8$ và $BC = 7$. Số đo góc $\widehat{BAC}$ bằng
+	\choice
+	{\True $60^\circ$}
+	{$120^\circ$}
+	{$45^\circ$}
+	{$30^\circ$}
+	\loigiai[-1]{
+		Áp dụng hệ quả định lí côsin trong tam giác $ABC$:
+		\[
+		\cos A = \dfrac{AB^2 + AC^2 - BC^2}{2 \cdot AB \cdot AC} = \dfrac{5^2 + 8^2 - 7^2}{2 \cdot 5 \cdot 8} = \dfrac{40}{80} = \dfrac{1}{2}.
+		\]
+		Suy ra $\widehat{BAC} = 60^\circ$.
+	}
+\end{ex}
+
+%--------------------------------- Câu 3 ---------------------------------
+% Định lí côsin và định lí sin trong tam giác | TH | Đáp án: \dfrac{7\sqrt{3}}{3}
+\tmathneed{0.15\textheight}
+\begin{ex}%[0H4B2-TN]
+	Cho tam giác $ABC$ có $AB = 3$, $AC = 8$ và $\widehat{BAC} = 60^\circ$. Bán kính $R$ của đường tròn ngoại tiếp tam giác $ABC$ bằng
+	\choice
+	{$7\sqrt{3}$}
+	{$\dfrac{7\sqrt{3}}{2}$}
+	{$\dfrac{7}{2}$}
+	{\True $\dfrac{7\sqrt{3}}{3}$}
+	\loigiai[-1]{
+		Áp dụng định lí côsin trong tam giác $ABC$:
+		\[
+		BC^2 = AB^2 + AC^2 - 2 \cdot AB \cdot AC \cdot \cos 60^\circ = 3^2 + 8^2 - 2 \cdot 3 \cdot 8 \cdot \dfrac{1}{2} = 49 \implies BC = 7.
+		\]
+		Áp dụng định lí sin, bán kính đường tròn ngoại tiếp là $R = \dfrac{BC}{2\sin A} = \dfrac{7}{2 \cdot \dfrac{\sqrt{3}}{2}} = \dfrac{7\sqrt{3}}{3}$.
+	}
+\end{ex}
+
+%--------------------------------- Câu 4 ---------------------------------
+% Khái niệm vectơ | NB | Đáp án: \overrightarrow{AB} = \overrightarrow{OC}
+\tmathneed{0.20\textheight}
+\begin{ex}%[0H5Y1-TN]
+	\immini[thm]{
+		Cho lục giác đều $ABCDEF$ tâm $O$ (như hình vẽ bên). Khẳng định nào sau đây \textbf{đúng}?
+		\choice
+		{$\overrightarrow{AB} = \overrightarrow{DE}$}
+		{\True $\overrightarrow{AB} = \overrightarrow{OC}$}
+		{$\overrightarrow{OA} = \overrightarrow{OD}$}
+		{$\overrightarrow{BC} = \overrightarrow{EF}$}
+	}{
+		\scalebox{0.6}{
+			\begin{tikzpicture}[line join=round, line cap=round, font=\footnotesize]
+				% Tọa độ các đỉnh lục giác đều tâm O
+				\coordinate (O) at (0,0);
+				\coordinate (A) at (2,0);
+				\coordinate (B) at (1,1.732);
+				\coordinate (C) at (-1,1.732);
+				\coordinate (D) at (-2,0);
+				\coordinate (E) at (-1,-1.732);
+				\coordinate (F) at (1,-1.732);
+				% Các đường chéo qua tâm O
+				\draw[dashed, thin, gray!75!black] (A)--(D) (B)--(E) (C)--(F);
+				% Các cạnh lục giác đều
+				\fill[cyan!8] (A)--(B)--(C)--(D)--(E)--(F)--cycle;
+				\draw[thick, blue!75!black] (A)--(B)--(C)--(D)--(E)--(F)--cycle;
+				% Ghi tên điểm
+				\fill (O) circle (1.6pt) node[below=2pt] {$O$};
+				\fill (A) circle (1.6pt) node[right] {$A$};
+				\fill (B) circle (1.6pt) node[above right] {$B$};
+				\fill (C) circle (1.6pt) node[above left] {$C$};
+				\fill (D) circle (1.6pt) node[left] {$D$};
+				\fill (E) circle (1.6pt) node[below left] {$E$};
+				\fill (F) circle (1.6pt) node[below right] {$F$};
+			\end{tikzpicture}
+		}
+	}
+	\loigiai[-1]{
+		Quan sát hình vẽ lục giác đều $ABCDEF$ tâm $O$, tứ giác $ABCO$ là hình bình hành (thậm chí là hình thoi) nên hai vectơ $\overrightarrow{AB}$ và $\overrightarrow{OC}$ cùng hướng và có cùng độ dài. Do đó $\overrightarrow{AB} = \overrightarrow{OC}$.\\
+		Các cặp vectơ ở các phương án còn lại đều ngược hướng nên không bằng nhau.
+	}
+\end{ex}
+
+%--------------------------------- Câu 5 ---------------------------------
+% Tổng và hiệu của hai vectơ | TH | Đáp án: 2a
+\tmathneed{0.15\textheight}
+\begin{ex}%[0H5B2-TN]
+	Cho hình thoi $ABCD$ cạnh $a$ có $\widehat{ABC} = 120^\circ$. Độ dài của vectơ $\overrightarrow{BA} + \overrightarrow{BC} + \overrightarrow{BD}$ bằng
+	\choice
+	{$a\sqrt{3}$}
+	{$2a\sqrt{3}$}
+	{\True $2a$}
+	{$a$}
+	\loigiai[-1]{
+		Theo quy tắc hình bình hành, ta có $\overrightarrow{BA} + \overrightarrow{BC} = \overrightarrow{BD}$.\\
+		Suy ra $\overrightarrow{BA} + \overrightarrow{BC} + \overrightarrow{BD} = 2\overrightarrow{BD}$.\\
+		Vì $\widehat{ABC} = 120^\circ$ nên $\widehat{BAD} = 60^\circ$, do đó $\triangle ABD$ đều cạnh $a$, suy ra $BD = a$.\\
+		Vậy $\left|\overrightarrow{BA} + \overrightarrow{BC} + \overrightarrow{BD}\right| = 2BD = 2a$.
+	}
+\end{ex}
+
+%--------------------------------- Câu 6 ---------------------------------
+% Tích của một số với một vectơ | TH | Đáp án: \overrightarrow{AG} = \dfrac{2}{3}\overrightarrow{AC}
+\tmathneed{0.15\textheight}
+\begin{ex}%[0H5B3-TN]
+	Cho hình bình hành $ABCD$ tâm $O$. Gọi $G$ là trọng tâm của tam giác $BCD$. Đẳng thức vectơ nào sau đây đúng?
+	\choice
+	{\True $\overrightarrow{AG} = \dfrac{2}{3}\overrightarrow{AC}$}
+	{$\overrightarrow{AG} = \dfrac{1}{3}\overrightarrow{AC}$}
+	{$\overrightarrow{AG} = \dfrac{3}{4}\overrightarrow{AC}$}
+	{$\overrightarrow{AG} = \dfrac{4}{3}\overrightarrow{AC}$}
+	\loigiai[-1]{
+		Vì $G$ là trọng tâm tam giác $BCD$ nên với điểm $A$ ta có $3\overrightarrow{AG} = \overrightarrow{AB} + \overrightarrow{AC} + \overrightarrow{AD}$.\\
+		Mặt khác $ABCD$ là hình bình hành nên $\overrightarrow{AB} + \overrightarrow{AD} = \overrightarrow{AC}$.\\
+		Suy ra $3\overrightarrow{AG} = 2\overrightarrow{AC} \iff \overrightarrow{AG} = \dfrac{2}{3}\overrightarrow{AC}$.
+	}
+\end{ex}
+
+%--------------------------------- Câu 7 ---------------------------------
+% Tích của một số với một vectơ | VD | Đáp án: \overrightarrow{AP} = \dfrac{1}{4}\overrightarrow{AB} + \dfrac{7}{12}\overrightarrow{AC}
+\tmathneed{0.15\textheight}
+\begin{ex}%[0H5K3-TN]
+	Cho tam giác $ABC$. Gọi $M$ là trung điểm của cạnh $BC$, $N$ là điểm thuộc cạnh $AC$ sao cho $NA = 2NC$ và $P$ là trung điểm của đoạn thẳng $MN$. Biểu diễn vectơ $\overrightarrow{AP}$ theo hai vectơ $\overrightarrow{AB}$ và $\overrightarrow{AC}$ ta được
+	\choice
+	{$\overrightarrow{AP} = \dfrac{1}{4}\overrightarrow{AB} + \dfrac{5}{12}\overrightarrow{AC}$}
+	{$\overrightarrow{AP} = \dfrac{1}{2}\overrightarrow{AB} + \dfrac{7}{12}\overrightarrow{AC}$}
+	{$\overrightarrow{AP} = \dfrac{1}{4}\overrightarrow{AB} + \dfrac{1}{3}\overrightarrow{AC}$}
+	{\True $\overrightarrow{AP} = \dfrac{1}{4}\overrightarrow{AB} + \dfrac{7}{12}\overrightarrow{AC}$}
+	\loigiai[-1]{
+		Vì $M$ là trung điểm $BC$ nên $\overrightarrow{AM} = \dfrac{1}{2}\overrightarrow{AB} + \dfrac{1}{2}\overrightarrow{AC}$.\\
+		Vì $N$ thuộc cạnh $AC$ và $NA = 2NC$ nên $\overrightarrow{AN} = \dfrac{2}{3}\overrightarrow{AC}$.\\
+		Vì $P$ là trung điểm $MN$ nên:
+		\[
+		\overrightarrow{AP} = \dfrac{1}{2}\left(\overrightarrow{AM} + \overrightarrow{AN}\right) = \dfrac{1}{2}\left(\dfrac{1}{2}\overrightarrow{AB} + \dfrac{1}{2}\overrightarrow{AC} + \dfrac{2}{3}\overrightarrow{AC}\right) = \dfrac{1}{4}\overrightarrow{AB} + \dfrac{7}{12}\overrightarrow{AC}.
+		\]
+	}
+\end{ex}
+
+%--------------------------------- Câu 8 ---------------------------------
+% Tọa độ của vectơ và điểm trong mặt phẳng | NB | Đáp án: (-5; 3)
+\tmathneed{0.15\textheight}
+\begin{ex}%[0H7Y1-TN]
+	Trong mặt phẳng tọa độ $Oxy$, cho vectơ $\vec{u} = 3\vec{j} - 5\vec{i}$. Tọa độ của vectơ $\vec{u}$ là
+	\choice
+	{$(3; -5)$}
+	{\True $(-5; 3)$}
+	{$(5; -3)$}
+	{$(-3; 5)$}
+	\loigiai[-1]{
+		Ta viết lại $\vec{u} = -5\vec{i} + 3\vec{j}$, suy ra tọa độ của vectơ $\vec{u}$ là $(-5; 3)$.
+	}
+\end{ex}
+
+%--------------------------------- Câu 9 ---------------------------------
+% Tích vô hướng của hai vectơ | VD | Đáp án: 60^\circ
+\tmathneed{0.15\textheight}
+\begin{ex}%[0H5K4-TN]
+	Cho hai vectơ $\vec{a}$ và $\vec{b}$ thỏa mãn $|\vec{a}| = 3$, $|\vec{b}| = 4$ và $|\vec{a} + \vec{b}| = \sqrt{37}$. Số đo góc giữa hai vectơ $\vec{a}$ và $\vec{b}$ bằng
+	\choice
+	{$30^\circ$}
+	{$120^\circ$}
+	{\True $60^\circ$}
+	{$45^\circ$}
+	\loigiai[-1]{
+		Bình phương hai vế của $|\vec{a} + \vec{b}| = \sqrt{37}$, ta được:
+		\[
+		|\vec{a}|^2 + |\vec{b}|^2 + 2|\vec{a}|\cdot|\vec{b}|\cos(\vec{a}, \vec{b}) = 37 \iff 9 + 16 + 24\cos(\vec{a}, \vec{b}) = 37 \iff \cos(\vec{a}, \vec{b}) = \dfrac{1}{2}.
+		\]
+		Suy ra $(\vec{a}, \vec{b}) = 60^\circ$.
+	}
+\end{ex}
+
+%-------------------------------- Câu 10 ---------------------------------
+% Số gần đúng. Sai số | NB | Đáp án: 4 628 000
+\tmathneed{0.15\textheight}
+\begin{ex}%[0X6Y1-TN]
+	Cho số gần đúng $a = 4\,628\,390$ với độ chính xác $d = 400$. Số quy tròn của số gần đúng $a$ là
+	\choice
+	{\True $4\,628\,000$}
+	{$4\,628\,400$}
+	{$4\,629\,000$}
+	{$4\,630\,000$}
+	\loigiai[-1]{
+		Vì độ chính xác $d = 400$ có chữ số khác $0$ đầu tiên ở hàng trăm nên ta quy tròn số $a$ đến hàng nghìn.\\
+		Chữ số hàng trăm của $a$ là $3 < 5$ nên số quy tròn của $a$ là $4\,628\,000$.
+	}
+\end{ex}
+
+%-------------------------------- Câu 11 ---------------------------------
+% Các số đặc trưng đo xu thế trung tâm (Không ghép nhóm) | TH | Đáp án: 4,5
+\tmathneed{0.22\textheight}
+\begin{ex}%[0X6B2-TN]
+	Bảng tần số dưới đây thống kê số giờ tự học trong một tuần của $30$ học sinh lớp $10$:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|c|}
+			\hline
+			Số giờ tự học & $2$ & $3$ & $4$ & $5$ & $6$ & $7$ \\
+			\hline
+			Số học sinh & $4$ & $6$ & $5$ & $8$ & $4$ & $3$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Số trung vị $M_e$ của mẫu số liệu trên bằng
+	\choice
+	{$4$}
+	{$5$}
+	{$4{,}37$}
+	{\True $4{,}5$}
+	\loigiai[-1]{
+		Cỡ mẫu $n = 30$ (số chẵn) nên trung vị là trung bình cộng của giá trị thứ $15$ và thứ $16$ khi sắp xếp theo thứ tự không giảm.\\
+		Cộng dồn tần số: $4 + 6 + 5 = 15$, do đó giá trị thứ $15$ là $4$ và giá trị thứ $16$ là $5$.\\
+		Suy ra $M_e = \dfrac{4 + 5}{2} = 4{,}5$.
+	}
+\end{ex}
+
+%-------------------------------- Câu 12 ---------------------------------
+% Các số đặc trưng đo mức độ phân tán (Không ghép nhóm) | TH | Đáp án: 1,61
+\tmathneed{0.22\textheight}
+\begin{ex}%[0X6B3-TN]
+	Điểm kiểm tra $15$ phút môn Toán của $10$ học sinh trong một tổ được cho bởi bảng tần số sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Điểm số & $6$ & $7$ & $8$ & $9$ & $10$ \\
+			\hline
+			Số học sinh & $2$ & $3$ & $2$ & $2$ & $1$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Phương sai $s^2$ của mẫu số liệu trên bằng
+	\choice
+	{$1{,}27$}
+	{\True $1{,}61$}
+	{$1{,}79$}
+	{$2{,}00$}
+	\loigiai[-1]{
+		Số trung bình cộng của mẫu số liệu là:
+		\[
+		\overline{x} = \dfrac{6 \cdot 2 + 7 \cdot 3 + 8 \cdot 2 + 9 \cdot 2 + 10 \cdot 1}{10} = \dfrac{77}{10} = 7{,}7.
+		\]
+		Phương sai của mẫu số liệu là:
+		\[
+		s^2 = \dfrac{2 \cdot 6^2 + 3 \cdot 7^2 + 2 \cdot 8^2 + 2 \cdot 9^2 + 1 \cdot 10^2}{10} - 7{,}7^2 = \dfrac{609}{10} - 59{,}29 = 60{,}9 - 59{,}29 = 1{,}61.
+		\]
+	}
+\end{ex}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%                                   PHẦN II
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\tmathneed{0.30\textheight}
+\phan{II}{Câu trắc nghiệm đúng sai}{Thí sinh trả lời từ câu 1 đến câu 3. Trong mỗi ý \textbf{a)}, \textbf{b)}, \textbf{c)}, \textbf{d)} ở mỗi câu, thí sinh chọn đúng hoặc sai.}
+
+%--------------------------------- Câu 1 ---------------------------------
+% Tập hợp và các phép toán | TH | Đáp án: a) Đ  b) Đ  c) S  d) Đ
+\begin{ex}%[0D1B2-DS]
+	Cho hai tập hợp số thực $A = (-3; 5]$ và $B = [1; 7)$. Xét tính đúng sai của các khẳng định sau:
+	\choiceTFt
+	{\True Mệnh đề phủ định của mệnh đề ``$\forall x \in A,\ x \le 5$'' là ``$\exists x \in A,\ x > 5$''}
+	{\True Tập hợp $A \cap B = [1; 5]$}
+	{Tập hợp $A \setminus B = (-3; 1]$}
+	{\True Tập hợp $A \cup B$ có đúng $9$ phần tử là số nguyên}
+	\loigiai[5]{
+		\begin{itemchoice}
+			\itemch Đúng. Phủ định của kí hiệu $\forall$ là $\exists$, phủ định của quan hệ $\le$ là $>$.
+			\itemch Đúng. Biểu diễn $A = (-3; 5]$ và $B = [1; 7)$ trên trục số ta được $A \cap B = [1; 5]$.
+			\itemch Sai. Vì $1 \in B$ nên $1 \notin A \setminus B$, do đó $A \setminus B = (-3; 1)$.
+			\itemch Đúng. Ta có $A \cup B = (-3; 7)$. Các phần tử là số nguyên thuộc $(-3; 7)$ gồm $-2; -1; 0; 1; 2; 3; 4; 5; 6$, có đúng $9$ số nguyên.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%--------------------------------- Câu 2 ---------------------------------
+% Tọa độ của vectơ và điểm trong mặt phẳng | VD | Đáp án: a) Đ  b) Đ  c) Đ  d) S
+\tmathneed{0.24\textheight}
+\begin{ex}%[0H7K1-DS]
+	\immini[thm]{
+		Trên hệ trục tọa độ $Oxy$ (đơn vị trên mỗi trục là $1\text{ km}$), ba trạm quan trắc môi trường tại một khu đô thị đặt tại các vị trí $A(1; 2)$, $B(5; 0)$ và $C(3; 6)$ (xem hình minh họa).
+		\choiceTFt
+		{\True Tọa độ vectơ $\overrightarrow{AB} = (4; -2)$ và khoảng cách $AB = 2\sqrt{5}\text{ km}$}
+		{\True Tam giác $ABC$ là tam giác vuông cân tại $A$}
+		{\True Tọa độ tâm đường tròn ngoại tiếp tam giác $ABC$ là $I(4; 3)$}
+		{Để đặt thêm trạm $D$ sao cho tứ giác $ABCD$ là hình vuông thì tọa độ của trạm $D$ là $D(7; 4)$}
+	}{
+		\begin{tikzpicture}[scale=0.52, line join=round, line cap=round, font=\footnotesize]
+			% Tọa độ các điểm
+			\coordinate (A) at (1,2);
+			\coordinate (B) at (5,0);
+			\coordinate (C) at (3,6);
+			% Hệ trục và lưới nhẹ
+			\draw[very thin, gray!25] (-0.5,-0.5) grid (6.5,6.8);
+			\draw[->, thick] (-0.8,0)--(6.8,0) node[below] {$x$};
+			\draw[->, thick] (0,-0.8)--(0,7.1) node[left] {$y$};
+			% Tam giác ABC
+			\fill[cyan!12] (A)--(B)--(C)--cycle;
+			\draw[thick, blue!75!black] (A)--(B)--(C)--cycle;
+			% Ghi tên điểm
+			\fill[red!80!black] (A) circle (2.2pt) node[left] {$A(1;2)$};
+			\fill[red!80!black] (B) circle (2.2pt) node[below] {$B(5;0)$};
+			\fill[red!80!black] (C) circle (2.2pt) node[above right] {$C(3;6)$};
+		\end{tikzpicture}
+	}
+	\loigiai[5]{
+		\begin{itemchoice}
+			\itemch Đúng. Ta có $\overrightarrow{AB} = (5 - 1; 0 - 2) = (4; -2)$, suy ra $AB = \sqrt{4^2 + (-2)^2} = 2\sqrt{5}\text{ km}$.
+			\itemch Đúng. Ta có $\overrightarrow{AC} = (2; 4)$, suy ra $AC = \sqrt{2^2 + 4^2} = 2\sqrt{5} = AB$ và $\overrightarrow{AB} \cdot \overrightarrow{AC} = 4 \cdot 2 + (-2) \cdot 4 = 0$. Do đó $\triangle ABC$ vuông cân tại $A$.
+			\itemch Đúng. Vì $\triangle ABC$ vuông tại $A$ nên tâm $I$ đường tròn ngoại tiếp là trung điểm cạnh huyền $BC$, suy ra $I\left(\dfrac{5 + 3}{2}; \dfrac{0 + 6}{2}\right) = (4; 3)$.
+			\itemch Sai. Tứ giác $ABCD$ có hai đường chéo là $AC$ và $BD$ (thứ tự đỉnh $A \to B \to C \to D$), nên $\overrightarrow{AB} = \overrightarrow{DC} \iff D(x_C - 4; y_C + 2) = (-1; 8)$. (Điểm $(7; 4)$ làm tứ giác $ABDC$ là hình vuông, không phải $ABCD$).
+		\end{itemchoice}
+	}
+\end{ex}
+
+%--------------------------------- Câu 3 ---------------------------------
+% Các số đặc trưng đo mức độ phân tán (Không ghép nhóm) | VD | Đáp án: a) Đ  b) S  c) Đ  d) Đ
+\tmathneed{0.24\textheight}
+\begin{ex}%[0X6K3-DS]
+	Thống kê thời gian hoàn thành một bài kiểm tra trắc nghiệm $30$ phút (đơn vị: phút) của hai nhóm học sinh ở lớp $10\text{A}$ và lớp $10\text{B}$ (mỗi nhóm gồm $8$ học sinh) thu được hai mẫu số liệu sau:
+	\begin{itemize}
+		\item Nhóm lớp $10\text{A}$: $22;\ 24;\ 25;\ 25;\ 26;\ 26;\ 27;\ 25$.
+		\item Nhóm lớp $10\text{B}$: $18;\ 22;\ 24;\ 25;\ 26;\ 28;\ 29;\ 28$.
+	\end{itemize}
+	\choiceTFt
+	{\True Thời gian làm bài trung bình của cả hai nhóm học sinh đều bằng $25$ phút}
+	{Khoảng biến thiên của mẫu số liệu nhóm lớp $10\text{A}$ lớn hơn khoảng biến thiên của nhóm lớp $10\text{B}$}
+	{\True Khoảng tứ phân vị của nhóm lớp $10\text{A}$ là $\Delta_{Q_A} = 1{,}5$ và của nhóm lớp $10\text{B}$ là $\Delta_{Q_B} = 5$}
+	{\True Xét theo độ lệch chuẩn, tốc độ làm bài của nhóm lớp $10\text{A}$ đồng đều hơn nhóm lớp $10\text{B}$}
+	\loigiai[5]{
+		Sắp xếp hai mẫu số liệu theo thứ tự không giảm:
+		\begin{itemize}
+			\item Nhóm lớp $10\text{A}$: $22;\ 24;\ 25;\ 25;\ 25;\ 26;\ 26;\ 27$.
+			\item Nhóm lớp $10\text{B}$: $18;\ 22;\ 24;\ 25;\ 26;\ 28;\ 28;\ 29$.
+		\end{itemize}
+		\begin{itemchoice}
+			\itemch Đúng. Tổng số liệu của mỗi nhóm đều bằng $200$, suy ra $\overline{x}_A = \overline{x}_B = \dfrac{200}{8} = 25$ (phút).
+			\itemch Sai. Khoảng biến thiên của nhóm $10\text{A}$ là $R_A = 27 - 22 = 5$, còn của nhóm $10\text{B}$ là $R_B = 29 - 18 = 11$, nên $R_A < R_B$.
+			\itemch Đúng. Nhóm $10\text{A}$ có $Q_{1A} = \dfrac{24 + 25}{2} = 24{,}5$, $Q_{3A} = \dfrac{26 + 26}{2} = 26 \implies \Delta_{Q_A} = 1{,}5$. Nhóm $10\text{B}$ có $Q_{1B} = \dfrac{22 + 24}{2} = 23$, $Q_{3B} = \dfrac{28 + 28}{2} = 28 \implies \Delta_{Q_B} = 5$.
+			\itemch Đúng. Phương sai nhóm $10\text{A}$ là $s_A^2 = \dfrac{(-3)^2 + (-1)^2 + 3\cdot 0^2 + 2\cdot 1^2 + 2^2}{8} = 2 \implies s_A = \sqrt{2} \approx 1{,}41$.\\
+			Phương sai nhóm $10\text{B}$ là $s_B^2 = \dfrac{(-7)^2 + (-3)^2 + (-1)^2 + 0^2 + 1^2 + 2\cdot 3^2 + 4^2}{8} = 11{,}75 \implies s_B \approx 3{,}43$.\\
+			Vì $s_A < s_B$ nên tốc độ làm bài của nhóm lớp $10\text{A}$ đồng đều hơn nhóm lớp $10\text{B}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%                                  PHẦN III
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\tmathneed{0.24\textheight}
+\phan{III}{Câu trắc nghiệm trả lời ngắn}{Thí sinh trả lời từ câu 1 đến câu 4.}
+
+%--------------------------------- Câu 1 ---------------------------------
+% Giá trị lượng giác của một góc từ 0 đến 180 độ | VDC | Đáp án: 73,2
+\begin{ex}%[0H4G1-TL]
+	\immini[thm]{
+		Một vật nặng có trọng lượng $P = 200\text{ N}$ được treo cân bằng tại điểm $M$ bởi hai sợi dây cáp không dãn $MA$ và $MB$ gắn lên trần nhà nằm ngang sao cho dây $MA$ hợp với phương thẳng đứng góc $30^\circ$ và dây $MB$ hợp với phương thẳng đứng góc $60^\circ$ (như hình vẽ). Tính hiệu độ lớn lực căng của hai sợi dây $|T_1 - T_2|$ (đơn vị: Newton, làm tròn kết quả đến hàng phần mười).
+		\shortans{73,2}
+	}{
+		\scalebox{0.5}{
+			\begin{tikzpicture}[line join=round, line cap=round, >=stealth, font=\footnotesize]
+				% Tọa độ các điểm
+				\coordinate (M) at (0,0);
+				\coordinate (A) at (-1.5,2.598);
+				\coordinate (B) at (4.5,2.598);
+				\coordinate (T1) at (-0.9,1.559);
+				\coordinate (T2) at (1.559,0.9);
+				\coordinate (P) at (0,-2.0);
+				% Trần nhà
+				\draw[thick] (-2.4,2.598) -- (5.2,2.598);
+				\foreach \x in {-2.2,-1.8,...,5.0} {
+					\draw[thin] (\x,2.598) -- (\x+0.2,2.85);
+				}
+				% Phương thẳng đứng qua M
+				\draw[dashed, thin, gray!80!black] (0,2.598) -- (0,0);
+				% Dây treo
+				\draw[thick] (M) -- (A);
+				\draw[thick] (M) -- (B);
+				% Cung góc 30 và 60 độ so với phương thẳng đứng
+				\draw[thin, blue!75!black] (M) ++(90:0.95) arc (90:120:0.95);
+				\node[blue!75!black] at (-0.38,1.28) {$30^\circ$};
+				\draw[thin, teal!75!black] (M) ++(30:0.78) arc (30:90:0.78);
+				\node[teal!75!black] at (0.62,0.92) {$60^\circ$};
+				% Vectơ lực
+				\draw[->, very thick, red!80!black] (M) -- (T1) node[left] {$\overrightarrow{T_1}$};
+				\draw[->, very thick, red!80!black] (M) -- (T2) node[below right] {$\overrightarrow{T_2}$};
+				\draw[->, very thick, blue!80!black] (M) -- (P) node[right] {$\overrightarrow{P}$};
+				% Ghi tên điểm
+				\fill (A) circle (1.6pt) node[below left] {$A$};
+				\fill (B) circle (1.6pt) node[below right] {$B$};
+				\fill (M) circle (2pt) node[below left=2pt] {$M$};
+			\end{tikzpicture}
+		}
+	}
+	\loigiai[8]{
+		Vì vật ở trạng thái cân bằng nên $\overrightarrow{T_1} + \overrightarrow{T_2} + \overrightarrow{P} = \vec{0}$.\\
+		Chiếu đẳng thức vectơ lên phương ngang và phương thẳng đứng, ta được hệ phương trình:
+		\[
+		\begin{cases}
+			T_1 \sin 30^\circ = T_2 \sin 60^\circ \\
+			T_1 \cos 30^\circ + T_2 \cos 60^\circ = 200
+		\end{cases}
+		\iff
+		\begin{cases}
+			\dfrac{1}{2}T_1 = \dfrac{\sqrt{3}}{2}T_2 \\
+			\dfrac{\sqrt{3}}{2}T_1 + \dfrac{1}{2}T_2 = 200.
+		\end{cases}
+		\]
+		Từ phương trình thứ nhất suy ra $T_1 = \sqrt{3}T_2$. Thay vào phương trình thứ hai:
+		\[
+		\dfrac{3}{2}T_2 + \dfrac{1}{2}T_2 = 200 \iff 2T_2 = 200 \iff T_2 = 100\text{ (N)}.
+		\]
+		Suy ra $T_1 = 100\sqrt{3}\text{ (N)}$.\\
+		Vậy hiệu độ lớn lực căng là $|T_1 - T_2| = 100\sqrt{3} - 100 \approx 73{,}2\text{ (N)}$.
+	}
+\end{ex}
+
+%--------------------------------- Câu 2 ---------------------------------
+% Tích vô hướng của hai vectơ | VD | Đáp án: 1474
+\tmathneed{0.18\textheight}
+\begin{ex}%[0H5K4-TL]
+	\immini[thm]{
+		Một người công nhân dùng một lực kéo không đổi $\vec{F}$ có độ lớn $120\text{ N}$ tác dụng vào một thùng hàng, làm thùng hàng trượt thẳng trên mặt sàn nằm ngang một quãng đường dài $15\text{ m}$ theo vectơ độ dịch chuyển $\vec{d}$. Biết phương của lực kéo $\vec{F}$ hợp với hướng chuyển động của thùng hàng một góc $35^\circ$ (như hình vẽ) và công $A$ (đơn vị: Jun) sinh bởi lực $\vec{F}$ được tính theo công thức $A = \vec{F} \cdot \vec{d}$. Tính công $A$ sinh bởi lực kéo trên (đơn vị: Jun, làm tròn kết quả đến hàng đơn vị).
+		\shortans{1474}
+	}{
+		\begin{tikzpicture}[scale=0.68, line join=round, line cap=round, >=stealth, font=\footnotesize]
+			% Mặt sàn
+			\draw[thick, gray!70!black] (-0.6,0) -- (5.2,0);
+			\foreach \x in {-0.5,-0.1,...,4.9} {
+				\draw[thin, gray!60] (\x,0) -- (\x-0.18,-0.22);
+			}
+			% Thùng hàng
+			\filldraw[fill=orange!20, draw=brown!70!black, thick] (0.2,0) rectangle (1.8,1.2);
+			\coordinate (O) at (1.8,0.6);
+			\coordinate (D) at (4.6,0.6);
+			\coordinate (F) at (4.1,2.21);
+			% Vectơ độ dịch chuyển và vectơ lực
+			\draw[->, very thick, blue!80!black] (O) -- (D) node[below=2pt] {$\vec{d}$};
+			\draw[->, very thick, red!80!black] (O) -- (F) node[above right] {$\vec{F}$};
+			% Góc 35 độ
+			\draw[thin, teal!80!black] (O) ++(0:1.05) arc (0:35:1.05);
+			\node[teal!80!black] at (3.25,0.95) {$35^\circ$};
+			\fill (O) circle (1.6pt);
+		\end{tikzpicture}
+	}
+	\loigiai[8]{
+		Theo công thức tính công cơ học bằng tích vô hướng của hai vectơ:
+		\[
+		A = \vec{F} \cdot \vec{d} = |\vec{F}| \cdot |\vec{d}| \cdot \cos\left(\vec{F}, \vec{d}\right) = 120 \cdot 15 \cdot \cos 35^\circ \approx 1\,474{,}47 \approx 1\,474\text{ (J)}.
+		\]
+	}
+\end{ex}
+
+%--------------------------------- Câu 3 ---------------------------------
+% Định lí côsin và định lí sin trong tam giác | VDC | Đáp án: 21,1
+\tmathneed{0.18\textheight}
+\begin{ex}%[0H4G2-TL]
+	\immini[thm]{
+		Để đo chiều cao $CD$ của một tháp truyền hình (với $C$ là chân tháp, $CD$ vuông góc với mặt đất nằm ngang), người ta chọn hai vị trí quan sát $A$ và $B$ trên mặt đất cách nhau $AB = 50\text{ m}$ (không thẳng hàng với $C$). Đo được các góc trên mặt đất $\widehat{CAB} = 60^\circ$, $\widehat{CBA} = 45^\circ$ và góc nâng từ điểm $A$ nhìn lên đỉnh tháp $D$ là $\widehat{CAD} = 30^\circ$ (như hình vẽ). Tính chiều cao $CD$ của tháp truyền hình (đơn vị: mét, làm tròn kết quả đến hàng phần mười).
+		\shortans{21,1}
+	}{
+		\scalebox{0.6}{
+			\begin{tikzpicture}[line join=round, line cap=round, >=stealth]
+				% =========================================================
+				% KHAI BÁO TỌA ĐỘ CHÍNH (PHÉP CHIẾU KHÔNG GIAN 3D CHUẨN TỈ LỆ)
+				% AB = 50 m; góc CAB = 60 độ; góc CBA = 45 độ; góc CAD = 30 độ
+				% =========================================================
+				\coordinate (A) at (0.000,0.000);
+				\coordinate (B) at (7.250,-1.400);
+				\coordinate (C) at (5.665,1.643);
+				\coordinate (D) at (5.665,5.553);
+				
+				% =========================================================
+				% BỐI CẢNH MẶT ĐẤT NẰM NGANG, MÂY TRỜI & CÂY XANH (KHÔNG ĐÓNG KHUNG)
+				% =========================================================
+				% Đám mây trắng nhẹ phía trên bầu trời
+				\fill[cyan!10!white, opacity=0.85]
+				(1.35,4.75) ellipse [x radius=0.62, y radius=0.20]
+				(1.85,4.88) ellipse [x radius=0.45, y radius=0.21]
+				(2.30,4.74) ellipse [x radius=0.48, y radius=0.17];
+				\fill[cyan!10!white, opacity=0.75]
+				(7.35,4.45) ellipse [x radius=0.48, y radius=0.16]
+				(7.76,4.56) ellipse [x radius=0.36, y radius=0.17]
+				(8.12,4.44) ellipse [x radius=0.38, y radius=0.14];
+				
+				% Thảm cỏ mặt đất nằm ngang dạng tự nhiên (không đóng khung)
+				\fill[green!16!yellow!15]
+				(-1.35,0.12) .. controls (-0.85,1.35) and (2.65,2.45) .. (5.85,2.35)
+				.. controls (7.85,2.28) and (8.85,1.15) .. (8.65,-0.55)
+				.. controls (8.45,-1.85) and (6.85,-2.35) .. (4.25,-2.05)
+				.. controls (1.55,-1.75) and (-1.65,-0.85) .. cycle;
+				
+				% Đường viền địa hình mảnh dịu
+				\draw[thin, green!40!teal!35]
+				(-1.35,0.12) .. controls (-0.85,1.35) and (2.65,2.45) .. (5.85,2.35)
+				.. controls (7.85,2.28) and (8.85,1.15) .. (8.65,-0.55)
+				.. controls (8.45,-1.85) and (6.85,-2.35) .. (4.25,-2.05)
+				.. controls (1.55,-1.75) and (-1.65,-0.85) .. cycle;
+				
+				% Một vài cụm cây xanh nhỏ tạo bối cảnh tự nhiên xung quanh
+				\foreach \tx/\ty/\sc in {0.55/1.35/0.58, 1.25/1.62/0.50, 7.65/1.25/0.62, 8.05/0.75/0.52} {
+					\begin{scope}[shift={(\tx,\ty)}, scale=\sc]
+						\fill[green!35!black!18] (0.04,-0.04) ellipse [x radius=0.28, y radius=0.09];
+						\draw[line width=1.8pt, brown!65!black] (0,-0.02) -- (0,0.24);
+						\fill[green!48!teal!72] (0,0.40) circle (0.26);
+						\fill[green!58!teal!78] (-0.16,0.33) circle (0.19);
+						\fill[green!42!teal!68] (0.16,0.33) circle (0.19);
+					\end{scope}
+				}
+				
+				% Tô nhẹ mặt tam giác ABC nằm trên mặt đất
+				\fill[teal!14!green!16, opacity=0.65] (A) -- (B) -- (C) -- cycle;
+				
+				% =========================================================
+				% CÁC GÓC TRÊN MẶT ĐẤT (60 ĐỘ, 45 ĐỘ) VÀ GÓC NÂNG (30 ĐỘ)
+				% =========================================================
+				% Góc CAB = 60 độ trên mặt đất
+				\fill[teal!26, opacity=0.85] (A) -- ++(-10.93:1.55) arc (-10.93:16.17:1.55) -- cycle;
+				\draw[thick, teal!80!black] (A) ++(-10.93:1.55) arc (-10.93:16.17:1.55);
+				\path (A) ++(2.62:2.12) node[text=teal!78!black, font=\small\bfseries] {$60^\circ$};
+				
+				% Góc nâng CAD = 30 độ
+				\fill[orange!26, opacity=0.85] (A) -- ++(16.17:1.35) arc (16.17:44.43:1.35) -- cycle;
+				\draw[thick, orange!85!black] (A) ++(16.17:1.35) arc (16.17:44.43:1.35);
+				\path (A) ++(30.30:1.92) node[text=orange!78!black, font=\small\bfseries] {$30^\circ$};
+				
+				% Góc CBA = 45 độ trên mặt đất
+				\fill[blue!20, opacity=0.85] (B) -- ++(117.51:1.15) arc (117.51:169.07:1.15) -- cycle;
+				\draw[thick, blue!78!black] (B) ++(117.51:1.15) arc (117.51:169.07:1.15);
+				\path (B) ++(143.29:1.65) node[text=blue!78!black, font=\small\bfseries] {$45^\circ$};
+				
+				% =========================================================
+				% CÁC ĐOẠN THẲNG HÌNH HỌC: AB, BC, AC VÀ TIA NGẮM AD
+				% =========================================================
+				\draw[very thick, teal!72!black] (A) -- (B) -- (C) -- cycle;
+				\draw[very thick, red!78!black]  (A) -- (D);
+				
+				% =========================================================
+				% THÁP TRUYỀN HÌNH CD DỰNG THẲNG ĐỨNG TẠI C
+				% =========================================================
+				\begin{scope}[shift={(C)}]
+					% Nền bệ bê tông dưới chân tháp
+					\fill[gray!38!green!22] (0,-0.04) ellipse [x radius=0.68, y radius=0.18];
+					\filldraw[fill=gray!28, draw=gray!70!black, thin]
+					(-0.52,-0.04) -- (0.52,-0.04) -- (0.44,0.12) -- (-0.44,0.12) -- cycle;
+					
+					% Trục đứng CD (nét đứt mảnh làm trục chiều cao)
+					\draw[dashed, thick, gray!75!black] (0,0) -- (0,3.910);
+					
+					% Ký hiệu góc vuông giữa CD và CA tại chân tháp C
+					\draw[thick, black!80] (-0.307,-0.089) -- (-0.307,0.231) -- (0,0.320);
+					
+					% Khung giàn thép tháp truyền hình sơn đỏ - trắng đặc trưng
+					\draw[line width=1.4pt, red!76!black]
+					(-0.42,0.12) .. controls (-0.28,1.05) and (-0.18,2.00) .. (-0.12,2.78);
+					\draw[line width=1.4pt, red!76!black]
+					(0.42,0.12) .. controls (0.28,1.05) and (0.18,2.00) .. (0.12,2.78);
+					
+					% Các tầng thanh giằng chéo của thân tháp
+					\foreach \y/\w/\yn/\wn/\col in {%
+						0.12/0.42/0.62/0.33/{red!72!black},
+						0.62/0.33/1.12/0.26/{gray!70!black},
+						1.12/0.26/1.62/0.20/{red!72!black},
+						1.62/0.20/2.12/0.16/{gray!70!black},
+						2.12/0.16/2.62/0.13/{red!72!black}%
+					} {
+						\draw[thin, \col] (-\w,\y) -- (\wn,\yn) (\w,\y) -- (-\wn,\yn);
+						\draw[thin, \col] (-\wn,\yn) -- (\wn,\yn);
+					}
+					
+					% Đài phát sóng (khoang tròn đặc trưng của tháp truyền hình)
+					\filldraw[fill=white, draw=red!75!black, thick, rounded corners=2pt]
+					(-0.30,2.72) rectangle (0.30,2.98);
+					\fill[cyan!45!blue!65] (-0.24,2.80) rectangle (0.24,2.90);
+					\filldraw[fill=red!78!orange!85, draw=red!50!black, thin]
+					(-0.22,2.98) -- (0.22,2.98) -- (0.14,3.12) -- (-0.14,3.12) -- cycle;
+					
+					% Trụ kim ăng-ten trên cùng lên tới đỉnh D(0; 3.910)
+					\draw[line width=1.8pt, red!80!black] (0,3.12) -- (0,3.910);
+					\draw[thick, gray!75!black] (-0.14,3.34) -- (0.14,3.34) (-0.10,3.58) -- (0.10,3.58);
+					
+					% Các vòng sóng truyền hình phát ra từ đỉnh tháp D
+					\foreach \rr in {0.22, 0.38, 0.54} {
+						\draw[thick, cyan!70!blue] (0,3.910) ++(-35:\rr) arc (-35:35:\rr);
+						\draw[thick, cyan!70!blue] (0,3.910) ++(145:\rr) arc (145:215:\rr);
+					}
+				\end{scope}
+				
+				% =========================================================
+				% HAI VỊ TRÍ QUAN SÁT NHỎ (GIÁC KẾ) BÊN CẠNH A VÀ B
+				% =========================================================
+				% Giác kế đặt sát bên trái điểm A
+				\begin{scope}[shift={(-0.48,0.06)}, scale=0.48]
+					\draw[thick, brown!65!black] (0,0.68) -- (-0.28,0) (0,0.68) -- (0,0) (0,0.68) -- (0.28,0);
+					\filldraw[fill=orange!80!yellow, draw=brown!55!black, thin] (-0.14,0.66) rectangle (0.14,0.82);
+					\draw[line width=2.0pt, blue!70!black] (0,0.80) -- ++(32:0.34);
+				\end{scope}
+				
+				% Giác kế đặt sát bên phải điểm B
+				\begin{scope}[shift={(7.75,-1.35)}, scale=0.48]
+					\draw[thick, brown!65!black] (0,0.68) -- (-0.28,0) (0,0.68) -- (0,0) (0,0.68) -- (0.28,0);
+					\filldraw[fill=orange!80!yellow, draw=brown!55!black, thin] (-0.14,0.66) rectangle (0.14,0.82);
+					\draw[line width=2.0pt, blue!70!black] (0,0.80) -- ++(135:0.34);
+				\end{scope}
+				
+				% =========================================================
+				% ĐÁNH DẤU CÁC ĐIỂM A, B, C, D VÀ GHI NHÃN KÍCH THƯỚC
+				% =========================================================
+				\foreach \P in {A, B, C, D} {
+					\fill[white] (\P) circle (2.6pt);
+					\fill[red!82!black] (\P) circle (1.8pt);
+				}
+				
+				\node[below left=3pt, font=\small\bfseries]  at (A) {$A$};
+				\node[below right=3pt, font=\small\bfseries] at (B) {$B$};
+				\node[right=12pt, font=\small\bfseries]      at (5.68,1.52) {$C$};
+				\node[above=5pt, font=\small\bfseries]       at (D) {$D$};
+				
+				% Nhãn khoảng cách AB = 50 m
+				\node[below=6pt, text=black!90, font=\small\bfseries, rotate=-10.9]
+				at (3.58,-0.75) {$50\text{ m}$};
+			\end{tikzpicture}
+		}
+	}
+	\loigiai[8]{
+		Xét tam giác $ABC$ nằm trên mặt đất, ta có:
+		\[
+		\widehat{ACB} = 180^\circ - \widehat{CAB} - \widehat{CBA} = 180^\circ - 60^\circ - 45^\circ = 75^\circ.
+		\]
+		Áp dụng định lí sin trong tam giác $ABC$:
+		\[
+		\dfrac{AC}{\sin 45^\circ} = \dfrac{AB}{\sin 75^\circ} \implies AC = \dfrac{50\sin 45^\circ}{\sin 75^\circ}.
+		\]
+		Xét tam giác $ACD$ vuông tại $C$ có $\widehat{CAD} = 30^\circ$, ta có chiều cao của tháp là:
+		\[
+		CD = AC \tan 30^\circ = \dfrac{50\sin 45^\circ \cdot \tan 30^\circ}{\sin 75^\circ} \approx 21{,}13 \approx 21{,}1\text{ (m)}.
+		\]
+	}
+\end{ex}
+
+%--------------------------------- Câu 4 ---------------------------------
+% Các số đặc trưng đo mức độ phân tán (Không ghép nhóm) | VDC | Đáp án: 16
+\tmathneed{0.18\textheight}
+\begin{ex}%[0X6G3-TL]
+	Thời gian hoàn thành một bài tập lập trình (đơn vị: phút) của $6$ học sinh trong câu lạc bộ Tin học gồm $4$ số liệu đọc rõ là $13;\ 15;\ 19;\ 21$ và hai số liệu bị nhòe mực là $a,\ b$ (với $a < b$). Biết rằng thời gian trung bình của cả $6$ học sinh bằng $18$ phút và phương sai của mẫu số liệu gồm $6$ giá trị trên bằng $30$. Tính hiệu $b - a$.
+	\shortans{16}
+	\loigiai[8]{
+		Vì số trung bình cộng của $6$ giá trị bằng $18$ nên:
+		\[
+		13 + 15 + 19 + 21 + a + b = 6 \cdot 18 = 108 \iff a + b = 40.
+		\]
+		Phương sai của mẫu số liệu bằng $30$ nên tổng bình phương các độ lệch so với $\overline{x} = 18$ bằng $6 \cdot 30 = 180$:
+		\[
+		(13 - 18)^2 + (15 - 18)^2 + (19 - 18)^2 + (21 - 18)^2 + (a - 18)^2 + (b - 18)^2 = 180.
+		\]
+		Thu gọn ta được $25 + 9 + 1 + 9 + (a - 18)^2 + (b - 18)^2 = 180 \iff (a - 18)^2 + (b - 18)^2 = 136$.\\
+		Đặt $u = a - 18$ và $v = b - 18$ (với $u < v$). Khi đó $u + v = (a + b) - 36 = 4$ và $u^2 + v^2 = 136$.\\
+		Ta có $(v - u)^2 = 2(u^2 + v^2) - (u + v)^2 = 2 \cdot 136 - 4^2 = 256$.\\
+		Vì $v > u$ nên $b - a = v - u = \sqrt{256} = 16$. (Cụ thể $a = 12$ và $b = 28$).
+	}
+\end{ex}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%                                   PHẦN IV
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\tmathneed{0.24\textheight}
+\phan{IV}{Tự luận}{Thí sinh trả lời từ câu 1 đến câu 2.}
+
+%--------------------------------- Câu 1 ---------------------------------
+% Định lí côsin và định lí sin trong tam giác | Ý a) (0,5 đ) TH | Ý b) (0,5 đ) TH
+\begin{ex}%[0H4B2-TL]
+	Cho tam giác $ABC$ có độ dài ba cạnh $BC = 10\text{ cm}$, $AC = 17\text{ cm}$ và $AB = 21\text{ cm}$.
+	\begin{enumerate}
+		\item[a)] (0{,}5 điểm) Tính diện tích tam giác $ABC$.
+		\item[b)] (0{,}5 điểm) Tính độ dài đường cao $h_c$ kẻ từ đỉnh $C$ xuống cạnh $AB$ của tam giác $ABC$.
+	\end{enumerate}
+	\loigiai{
+		\textbf{a) Tính diện tích tam giác $ABC$:}
+		\begin{itemize}
+			\item Nửa chu vi tam giác $ABC$ là $p = \dfrac{10 + 17 + 21}{2} = 24\text{ (cm)}$.
+			\item Áp dụng công thức Hê-rông, diện tích tam giác $ABC$ là:
+			\[
+			S = \sqrt{p(p - a)(p - b)(p - c)} = \sqrt{24 \cdot 14 \cdot 7 \cdot 3} = \sqrt{7\,056} = 84\ (\text{cm}^2).
+			\]
+		\end{itemize}
+		
+		\textbf{b) Tính độ dài đường cao $h_c$ kẻ từ đỉnh $C$:}
+		\begin{itemize}
+			\item Từ công thức diện tích tam giác $S = \dfrac{1}{2} \cdot AB \cdot h_c$, ta suy ra:
+			\[
+			h_c = \dfrac{2S}{AB} = \dfrac{2 \cdot 84}{21} = 8\text{ (cm)}.
+			\]
+		\end{itemize}
+	}
+\end{ex}
+
+%--------------------------------- Câu 2 ---------------------------------
+% Tọa độ của vectơ và điểm trong mặt phẳng | Ý a) (0,5 đ) TH | Ý b) (0,5 đ) TH
+\tmathneed{0.18\textheight}
+\begin{ex}%[0H7B1-TL]
+	Trong mặt phẳng tọa độ $Oxy$, cho tam giác $ABC$ có các đỉnh $A(1; 5)$, $B(-3; 1)$ và $C(5; -1)$.
+	\begin{enumerate}
+		\item[a)] (0{,}5 điểm) Tìm tọa độ trung điểm $M$ của cạnh $BC$ và tìm tọa độ điểm $D$ sao cho tứ giác $ABCD$ là hình bình hành.
+		\item[b)] (0{,}5 điểm) Tính độ dài của vectơ $\vec{u} = 2\overrightarrow{AB} - \overrightarrow{AC}$.
+	\end{enumerate}
+	\loigiai{
+		\textbf{a) Tìm tọa độ trung điểm $M$ và điểm $D$:}
+		\begin{itemize}
+			\item Tọa độ trung điểm $M$ của đoạn thẳng $BC$ là:
+			\[
+			M\left(\dfrac{-3 + 5}{2}; \dfrac{1 + (-1)}{2}\right) = (1; 0).
+			\]
+			\item Gọi $D(x_D; y_D)$. Ta có $\overrightarrow{AB} = (-4; -4)$ và $\overrightarrow{DC} = (5 - x_D; -1 - y_D)$.\\
+			Tứ giác $ABCD$ là hình bình hành khi và chỉ khi $\overrightarrow{AB} = \overrightarrow{DC}$:
+			\[
+			\begin{cases}
+				5 - x_D = -4 \\
+				-1 - y_D = -4
+			\end{cases}
+			\iff
+			\begin{cases}
+				x_D = 9 \\
+				y_D = 3.
+			\end{cases}
+			\]
+			Vậy $D(9; 3)$.
+		\end{itemize}
+		
+		\textbf{b) Tính độ dài của vectơ $\vec{u} = 2\overrightarrow{AB} - \overrightarrow{AC}$:}
+		\begin{itemize}
+			\item Ta có $\overrightarrow{AB} = (-4; -4)$ và $\overrightarrow{AC} = (4; -6)$.
+			\item Suy ra tọa độ vectơ $\vec{u}$ là:
+			\[
+			\vec{u} = 2(-4; -4) - (4; -6) = (-8 - 4;\ -8 + 6) = (-12; -2).
+			\]
+			\item Độ dài của vectơ $\vec{u}$ là:
+			\[
+			|\vec{u}| = \sqrt{(-12)^2 + (-2)^2} = \sqrt{148} = 2\sqrt{37}.
+			\]
+		\end{itemize}
+	}
+\end{ex}
